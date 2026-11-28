@@ -26,38 +26,138 @@ dns:
     geoip: true
     geoip-code: CN
 proxies:
-- name: 香港1
+- name: 美国1
+  server: 199.7.140.201
+  port: 443
+  type: vless
+  uuid: a52ac672-0f5f-4070-b8fd-6b5685fc8004
+  udp: true
+  tls: true
+  servername: www.cloudflare.com
+  reality-opts:
+    public-key: LRAkgKlj5BPtVAGEIZfO5LvDZ5Eg91X0CBKIYhBC1jE
+    short-id: ''
+  client-fingerprint: chrome
+  network: tcp
+- name: 美国2
   type: http
-  server: 119.28.24.235
-  port: 3128
+  server: 138.199.35.217
+  port: 9002
+  username: 'null'
+  password: 'null'
   tls: true
   skip-cert-verify: true
-- name: 美国1
-  type: vless
-  network: ws
-  server: www.gov.se
-  port: 8080
-  uuid: 989d58b8-d2ea-4d28-b5ff-0f3cd078f2cf
-  servername: www.gov.se
-  tls: false
-  ws-opts:
-    headers:
-      Host: sdf23g-billowing-moon-348e.mzm468gc.workers.dev
-    path: /
-- name: 美国2
-  type: vless
-  network: ws
-  server: 104.16.244.34
-  port: 2053
-  uuid: 97514cec-cf70-42b1-9743-3f89122adc8e
-  servername: cffq.pages.dev
-  tls: true
-  client-fingerprint: chrome
-  ws-opts:
-    headers:
-      Host: cffq.pages.dev
-    path: /?ed=2560
 - name: 美国3
+  password: ''
+  port: 9002
+  server: 138.199.35.212
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: ''
+  x-toolall-mihomo: true
+- name: 美国4
+  password: ''
+  port: 9002
+  server: 138.199.35.201
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: ''
+  x-toolall-mihomo: true
+- name: 美国5
+  type: vless
+  network: ws
+  server: 38.107.236.166
+  port: 8443
+  uuid: 48572af1-d091-457b-a86e-4a457e99927f
+  servername: 3h-unitedstates3.09vpn.com
+  skip-cert-verify: true
+  tls: true
+  udp: true
+  packet-encoding: xudp
+  ws-opts:
+    headers:
+      Host: 3h-unitedstates3.09vpn.com
+    path: /vless/
+- cipher: rc4-md5
+  name: 美国6
+  password: 14fFPrbezE3HDZzsMOr6
+  port: 8080
+  server: 107.155.57.51
+  type: ss
+  udp: true
+- name: 韩国1
+  type: http
+  server: 152.69.230.221
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- name: 美国7
+  server: 15.204.97.216
+  port: 23576
+  type: vless
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  servername: fuck.rkn
+  reality-opts:
+    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
+    short-id: '01'
+  client-fingerprint: chrome
+  network: tcp
+- cipher: aes-256-gcm
+  name: 香港1
+  password: AMok40FfaM+Ikwre16psBpVk6JHxsQZw
+  port: 8388
+  server: 209.248.57.105
+  type: ss
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 美国8
+  network: tcp
+  port: 23576
+  reality-opts:
+    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
+    short-id: '01'
+  server: 15.204.97.206
+  servername: fuck.rkn
+  tls: true
+  type: vless
+  udp: true
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 美国9
+  network: tcp
+  port: 23576
+  reality-opts:
+    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
+    short-id: '01'
+  server: ww13.levikogjgfdd.ir
+  servername: fuck.rkn
+  tls: true
+  type: vless
+  udp: true
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+- name: 美国10
+  server: 66.94.113.190
+  port: 443
+  type: vless
+  uuid: 31ce0fbd-130b-4188-82ac-5db19bc9debd
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  servername: www.tesla.com
+  reality-opts:
+    public-key: 02Yg4to3gnD2VkzaE9qBZlhsMqzE_oL5tZETE-8yx1Q
+    short-id: 53050dd29221b30f
+  client-fingerprint: firefox
+  network: tcp
+- name: 美国11
   type: vless
   network: ws
   server: ws.dhafhdtjdti.site
@@ -70,44 +170,13 @@ proxies:
     headers:
       Host: ws.dhafhdtjdti.site
     path: /
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 美国4
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: zpXR6Y36C8qUCIVk2p_j8C9KGeBk5xisLw66j3WFOls
-    short-id: 9f1fc5a631ef3126
-  server: 2.24.124.64
-  servername: www.cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 719b9354-45e2-4718-8709-d965b64554db
-- name: 美国5
-  type: vless
-  server: kuruish.org
-  port: 443
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-  udp: true
-  network: tcp
-  tls: true
-  servername: kuruish.org
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 美国6
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
-    short-id: c39cc7310a
-  server: 169.40.42.168
-  servername: yahoo.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
-- name: 美国7
+- name: 美国12
+  password: l1tlrdx52v
+  port: 62000
+  server: 66.253.2.69
+  type: socks5
+  username: u_rb1dba2
+- name: 美国13
   type: vmess
   network: ws
   server: 172.67.152.183
@@ -121,7 +190,7 @@ proxies:
     headers:
       Host: vmess.lbw666.dpdns.org
     path: /ws?ed=2048
-- name: 美国8
+- name: 美国14
   type: vmess
   network: ws
   server: 104.18.0.1
@@ -135,13 +204,13 @@ proxies:
     headers:
       Host: v2ray1.dozapp.xyz
     path: /lMnsZUN4/
-- name: 美国9
+- name: 美国15
   port: 9443
   server: 38.95.111.226
   skip-cert-verify: true
   tls: true
   type: http
-- name: 美国10
+- name: 美国16
   password: ''
   port: 9002
   server: 138.199.35.200
@@ -151,14 +220,15 @@ proxies:
   udp: true
   username: ''
   x-toolall-mihomo: true
-- name: 荷兰1
-  password: 04920673-035c-410d-94e4-5b1469d3fb6f
-  port: 42848
-  server: 171.22.183.158
-  sni: 171.22.183.158
-  tls: false
-  type: hysteria2
-- name: 美国11
+- name: 美国17
+  password: ae7eb4dwyaz25pxwgq59
+  port: 59689
+  server: 66.23.203.21
+  skip-cert-verify: true
+  sni: 66.23.203.21
+  type: trojan
+  udp: true
+- name: 美国18
   type: vless
   network: ws
   server: 172.64.154.113
@@ -171,7 +241,7 @@ proxies:
     headers:
       Host: freeceshi6.frii.site
     path: /proxyip=ProxyIP.JP.CMLiussss.net
-- name: 美国12
+- name: 美国19
   password: 'null'
   port: 9002
   server: 138.199.35.219
@@ -180,19 +250,16 @@ proxies:
   tls: true
   type: http
   username: 'null'
-- name: 瑞典1
-  password: d4ca9415f0eac7897472e1e5b86d2e96
-  port: 443
-  server: promo.betust.net
-  skip-cert-verify: false
-  sni: ''
-  type: hysteria2
-- name: 美国13
-  type: http
-  server: 138.199.35.220
+- name: 美国20
+  password: ''
   port: 9002
-  tls: true
+  server: 138.199.35.207
   skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: ''
+  x-toolall-mihomo: true
 - name: 巴西1
   type: vless
   network: ws
@@ -204,16 +271,6 @@ proxies:
     headers:
       Host: suh.cryptofront.uk
     path: /
-- name: 美国14
-  password: ''
-  port: 9002
-  server: 138.199.35.207
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: ''
-  x-toolall-mihomo: true
 - name: 加拿大1
   type: vless
   server: 104.21.219.160
@@ -228,7 +285,7 @@ proxies:
     path: /tyxyws
     headers:
       Host: jp3.yohototo.top
-- name: 美国15
+- name: 美国21
   type: vmess
   network: ws
   server: 104.21.0.1
@@ -241,7 +298,7 @@ proxies:
     headers:
       Host: vmess.lbw666.dpdns.org
     path: /ws
-- name: 美国16
+- name: 美国22
   type: vless
   network: ws
   server: 162.159.254.201
@@ -256,13 +313,7 @@ proxies:
     headers:
       Host: freeceshi6.frii.site
     path: /?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI
-- cipher: aes-256-gcm
-  name: 香港2
-  password: AMok40FfaM+Ikwre16psBpVk6JHxsQZw
-  port: 8388
-  server: 209.248.57.105
-  type: ss
-- name: 美国17
+- name: 美国23
   type: vless
   network: ws
   server: 104.17.70.206
@@ -285,40 +336,14 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: 英国1
-  server: uk-tube-01.stre4m.net
-  port: 13337
-  type: hysteria2
-  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
-  auth: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
-  sni: mother-earth.fyi
-  skip-cert-verify: true
-  alpn:
-  - h3
-- cipher: chacha20-ietf-poly1305
-  name: 爱沙尼亚1
-  password: 104243d8a410f4e54013b7fdb57c4b688d929c7b5b89e86b
-  plugin: v2ray-plugin
-  plugin-opts:
-    host: estonia.astroapps.io
-    mode: websocket
-    path: /fd3f56f3dc9f5ceca7e57ecd
-    tls: true
-  port: 443
-  server: estonia.astroapps.io
-  type: ss
-  udp: true
 proxy-groups:
 - name: 🚀 节点选择
   type: select
   proxies:
   - 香港
   - 美国
-  - 英国
+  - 韩国
   - 加拿大
-  - 荷兰
-  - 瑞典
-  - 爱沙尼亚
   - 巴西
   - ♻️ 自动选择
   - 🔯 故障转移
@@ -327,7 +352,6 @@ proxy-groups:
   type: select
   proxies:
   - 香港1
-  - 香港2
 - name: 美国
   type: select
   proxies:
@@ -348,27 +372,21 @@ proxy-groups:
   - 美国15
   - 美国16
   - 美国17
-- name: 英国
+  - 美国18
+  - 美国19
+  - 美国20
+  - 美国21
+  - 美国22
+  - 美国23
+- name: 韩国
   type: select
   proxies:
-  - 英国1
+  - 韩国1
 - name: 加拿大
   type: select
   proxies:
   - 加拿大1
   - 加拿大2
-- name: 荷兰
-  type: select
-  proxies:
-  - 荷兰1
-- name: 瑞典
-  type: select
-  proxies:
-  - 瑞典1
-- name: 爱沙尼亚
-  type: select
-  proxies:
-  - 爱沙尼亚1
 - name: 巴西
   type: select
   proxies:
@@ -376,32 +394,34 @@ proxy-groups:
 - name: ♻️ 自动选择
   type: url-test
   proxies: &id001
-  - 香港1
   - 美国1
   - 美国2
   - 美国3
   - 美国4
   - 美国5
   - 美国6
+  - 韩国1
   - 美国7
+  - 香港1
   - 美国8
   - 美国9
   - 美国10
-  - 荷兰1
   - 美国11
   - 美国12
-  - 瑞典1
   - 美国13
-  - 巴西1
   - 美国14
-  - 加拿大1
   - 美国15
   - 美国16
-  - 香港2
   - 美国17
+  - 美国18
+  - 美国19
+  - 美国20
+  - 巴西1
+  - 加拿大1
+  - 美国21
+  - 美国22
+  - 美国23
   - 加拿大2
-  - 英国1
-  - 爱沙尼亚1
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
