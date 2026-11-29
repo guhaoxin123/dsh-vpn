@@ -110,19 +110,6 @@ proxies:
     grpc-mode: gun
     grpc-service-name: mobile.api.Event
   udp: true
-- name: 🇳🇱 荷兰 | NLD
-  server: 13.141.36.10
-  port: 443
-  type: vless
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  tls: true
-  reality-opts:
-    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
-    short-id: 361d0dd59c70516f
-  servername: 5d0319t.nl7.h1clayd.click
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
 - name: 🇳🇱 荷兰 | NLD 4
   server: 201.34.142.108
   port: 443
@@ -258,24 +245,6 @@ proxies:
   client-fingerprint: firefox
   network: tcp
   udp: true
-- type: vless
-  name: 🇳🇱NL荷兰丨yoyapai.com (2)
-  server: 196.245.52.183
-  port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  udp: true
-  tls: true
-  servername: e60833x.nl7.h1clayd.click
-  sni: e60833x.nl7.h1clayd.click
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: jIRVNEf9SpuWP2nJrAbHGGIUnfzOmwZZlrNGw-Y-O2Q
-    short-id: 2d2598d60447a967
-  network: xhttp
-  xhttp-opts:
-    path: /d20896a4ce30
-    mode: auto
 - name: 🇮🇹 意大利 | ITA
   server: 202.50.253.27
   port: 19999
@@ -327,6 +296,16 @@ proxies:
     grpc-mode: gun
     grpc-service-name: glush.de5.v1
   udp: true
+- name: 🇬🇧 英国 | GBR 2
+  server: uk-tube-01.stre4m.net
+  port: 13337
+  type: hysteria2
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  auth: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  sni: mother-earth.fyi
+  skip-cert-verify: true
+  alpn:
+  - h3
 - name: 🇫🇷 法国 | FRA
   server: 108.158.198.2
   port: 443
@@ -362,6 +341,14 @@ proxies:
   client-fingerprint: chrome
   network: tcp
   udp: true
+- name: 🇬🇧 英国 | GBR
+  server: 128.254.186.163
+  port: 13337
+  type: hysteria2
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  auth: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  sni: mother-earth.fyi
+  skip-cert-verify: true
 - name: 🇮🇹 意大利 | ITA 3
   server: 202.50.253.45
   port: 19999
@@ -385,22 +372,6 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: false
-- name: 🇪🇸 西班牙 | ESP
-  server: api.ferrin.uk
-  port: 443
-  type: vless
-  uuid: 7d1a74fd-8a38-4a29-863f-5da53a9e557e
-  tls: true
-  alpn:
-  - h2
-  servername: 7d1a74fd.ferrin.uk
-  client-fingerprint: chrome
-  network: xhttp
-  xhttp-opts:
-    path: /es
-    host: api.ferrin.uk
-    mode: stream-one
-  udp: true
 - name: hysteria2-1853341683
   password: u63SxILNwtrQZ7Y1ZrFaZfsA
   port: 8443
@@ -1241,6 +1212,20 @@ proxies:
   type: vless
   udp: true
   uuid: d65cc14c-f53f-4fe2-b262-97856601319c
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: vless-1883103905
+  network: raw
+  port: 443
+  reality-opts:
+    public-key: xPnpkXu5qfwIArlHKvJsqKJnGdGbJK1tT2GzWMyLohA
+    short-id: 9c56fddf237e8eaf
+  server: 195.211.98.43
+  servername: www.cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 1b4b11d5-4c2d-4533-9a55-636757cdee94
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
   name: vless-1828036218
@@ -1283,13 +1268,6 @@ proxies:
   server: 138.2.73.238
   skip-cert-verify: true
   sni: 'off'
-  type: hysteria2
-- name: hysteria2-1827145159
-  password: usqmqUKJFIlCmvkCNSY64L3k
-  port: 443
-  server: 8.209.247.109
-  skip-cert-verify: true
-  sni: bing.com
   type: hysteria2
 - cipher: rc4-md5
   name: shadowsocks-1827963904
@@ -1340,20 +1318,20 @@ proxies:
   server: 68.183.235.240
   type: ss
   udp: true
-- client-fingerprint: safari
+- client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: vless-1947416912
+  name: vless-1831115760
   network: tcp
   port: 443
   reality-opts:
-    public-key: SmgYcFIvvFXW3xh4gvGhIJuQsaZvWkAylcjB6TEddEs
-    short-id: 896f52ba2cfca903
-  server: 47.251.108.158
+    public-key: zpXR6Y36C8qUCIVk2p_j8C9KGeBk5xisLw66j3WFOls
+    short-id: 9f1fc5a631ef3126
+  server: 2.24.124.64
   servername: www.cloudflare.com
   tls: true
   type: vless
   udp: true
-  uuid: 975fc322-6e38-434b-a53c-d39fed49b9a9
+  uuid: 719b9354-45e2-4718-8709-d965b64554db
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
   name: vless-1855697563
@@ -1466,6 +1444,27 @@ proxies:
   server: 169.150.210.233
   type: ss
   udp: true
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: vless-1827155341
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: cwWhNuekusD1iPZZ--7G891dU9PCacxyCYwsZxOApHA
+    short-id: b2efed6d157e7bb0
+  server: 5.34.177.164
+  servername: gateway.icloud.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: ca678d26-5435-4d13-b378-06c4c3b070ff
+- name: vless-1928739793
+  network: tcp
+  port: 10443
+  server: 178.172.227.124
+  type: vless
+  udp: true
+  uuid: 1af36694-b548-4b18-89a0-bc076eab4ed7
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: vless-1841767889
@@ -1703,20 +1702,6 @@ proxies:
   server: 82.38.31.195
   type: ss
   udp: true
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: vless-1939221436
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: H56cOJhw0xw76lDEpt7IuJJmVGemK6_CK34KtHwDMX8
-    short-id: ''
-  server: 47.251.25.74
-  servername: www.amazon.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 18805ff3-b420-45de-af18-93be14024ae8
 - client-fingerprint: random
   flow: xtls-rprx-vision
   name: vless-1853341457
@@ -1759,6 +1744,20 @@ proxies:
   type: vless
   udp: true
   uuid: 30572b57-f5ab-4eb8-82d4-a24d399b99f6
+- client-fingerprint: safari
+  flow: xtls-rprx-vision
+  name: vless-1935966863
+  network: tcp
+  port: 10444
+  reality-opts:
+    public-key: 0oTkcqwLTUNLnSOP-VUWErmy6usAIg-biBE6ioZO-Vo
+    short-id: 8debcf36f1cc69ff
+  server: 178.172.227.228
+  servername: ads.x5.ru
+  tls: true
+  type: vless
+  udp: true
+  uuid: b6e5dc56-836f-48c1-9163-b0b0b43b647d
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: vless-1853340978
@@ -1864,21 +1863,6 @@ proxies:
   server: 82.38.31.214
   type: ss
   udp: true
-- name: 美国 223
-  type: vless
-  network: ws
-  server: 38.107.236.166
-  port: 8443
-  uuid: 48572af1-d091-457b-a86e-4a457e99927f
-  servername: 3h-unitedstates3.09vpn.com
-  skip-cert-verify: true
-  tls: true
-  udp: true
-  packet-encoding: xudp
-  ws-opts:
-    headers:
-      Host: 3h-unitedstates3.09vpn.com
-    path: /vless/
 - name: 美国 251
   type: vmess
   network: tcp
@@ -1938,6 +1922,64 @@ proxies:
   skip-cert-verify: true
   tls: true
   udp: true
+- name: 比利时 003
+  type: vless
+  network: ws
+  server: OV-Germany1.09vpn.com
+  port: 80
+  uuid: 7d74eae4-8a06-4306-a923-ad686f30bf26
+  skip-cert-verify: false
+  udp: true
+  encryption: none
+  xudp: true
+  packet-encoding: xudp
+  ws-opts:
+    headers:
+      Host: OV-Germany1.09vpn.com
+    path: /vless/
+- name: 美国 329
+  type: vless
+  network: ws
+  server: OV-France1.09vpn.com
+  port: 80
+  uuid: 25f86cb1-2140-4085-abcb-c3a0ea7a4be0
+  skip-cert-verify: false
+  tls: false
+  udp: true
+  encryption: none
+  packet-encoding: xudp
+  ws-opts:
+    headers:
+      Host: OV-France1.09vpn.com
+    path: /vless/
+- name: 法国 005
+  type: vless
+  network: ws
+  server: sc-thenetherlands1.09vpn.com
+  port: 80
+  uuid: 40cc9b52-25b8-4cd5-8b45-715ae26e6baf
+  skip-cert-verify: false
+  tls: false
+  udp: true
+  encryption: none
+  packet-encoding: xudp
+  ws-opts:
+    headers:
+      Host: sc-thenetherlands1.09vpn.com
+    path: /vless/
+- name: 法国 006
+  type: vless
+  network: ws
+  server: SC-TheNetherlands1.09vpn.com
+  port: 80
+  uuid: 40cc9b52-25b8-4cd5-8b45-715ae26e6baf
+  skip-cert-verify: false
+  tls: false
+  encryption: none
+  ws-opts:
+    headers:
+      Host: SC-TheNetherlands1.09vpn.com
+    path: /vless/
 - type: vmess
   name: 日期：11-28
   server: 168.138.43.75
@@ -1956,14 +1998,14 @@ proxies:
     headers:
       Host: 168.138.43.75
 - type: vless
-  name: 🇳🇱_荷兰
-  server: 163.172.213.174
+  name: 🇩🇪_德国 (11)
+  server: ov-germany1.09vpn.com
   port: 80
-  uuid: e73df646-1f62-41bf-8c50-653497d603d0
+  uuid: 7d90f043-ed7f-40c9-ac2f-352987904958
   udp: true
   tls: false
-  servername: sc-thenetherlands2.09vpn.com
-  sni: sc-thenetherlands2.09vpn.com
+  servername: OV-Germany1.09vpn.com
+  sni: OV-Germany1.09vpn.com
   skip-cert-verify: true
   network: ws
   ws-opts:
@@ -1975,6 +2017,19 @@ proxies:
   uuid: 18cf8db1-9f86-43f7-baa0-382efb7f2dfa
   udp: true
   tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /vless/
+- type: vless
+  name: 🇩🇪_德国 (13)
+  server: 57.129.41.216
+  port: 80
+  uuid: 7d90f043-ed7f-40c9-ac2f-352987904958
+  udp: true
+  tls: false
+  servername: ov-germany1.09vpn.com
+  sni: ov-germany1.09vpn.com
   skip-cert-verify: true
   network: ws
   ws-opts:
@@ -1993,32 +2048,23 @@ proxies:
   network: ws
   ws-opts:
     path: /700gvl-us-free
-- type: vless
-  name: 🇬🇧_英国 (5)
-  server: 57.129.132.223
-  port: 80
-  uuid: dbb78c94-9f87-4d7d-b945-2000b60352fd
-  udp: true
-  tls: false
-  servername: '---@external_net---@external_net---@external_net---@external_net---@external_net'
-  sni: '---@external_net---@external_net---@external_net---@external_net---@external_net'
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /vless/
 - type: vmess
-  name: 🇬🇧_英国 (6)
-  server: 57.129.132.223
-  port: 80
-  uuid: a25cbf11-2908-4a1b-a3a8-9a571777dca3
+  name: 🇺🇸_美国 (8)
+  server: 172.66.0.1
+  port: 443
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
   cipher: auto
   alterId: 0
   udp: true
-  tls: false
+  tls: true
+  servername: vmess.lbw666.dpdns.org
+  sni: vmess.lbw666.dpdns.org
   skip-cert-verify: true
   network: ws
   ws-opts:
-    path: /vmess/
+    path: /ws
+    headers:
+      Host: vmess.lbw666.dpdns.org
 - type: vless
   name: 🇺🇸_美国 (17)
   server: x.m-90.xyz
@@ -2051,6 +2097,135 @@ proxies:
     headers:
       Host: 147-93-171-8.sslip.io
 - type: vless
+  name: 🇳🇱_荷兰 (26)
+  server: 188.164.248.110
+  port: 443
+  uuid: 13134515-adc7-404b-8d2a-f9ad99e8dcbd
+  udp: true
+  tls: true
+  servername: imanvipreserved.pages.dev
+  sni: imanvipreserved.pages.dev
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: imanvipreserved.pages.dev
+- type: vless
+  name: 🇩🇴_多米尼加共和国
+  server: 181.36.229.212
+  port: 443
+  uuid: 4859c235-2530-4062-9a0b-ea859cbbf861
+  udp: true
+  tls: true
+  servername: 1.proxy2.us.ci.
+  sni: 1.proxy2.us.ci.
+  skip-cert-verify: true
+  alpn:
+  - h3
+  - h2
+  - http/1.1
+  client-fingerprint: ios
+  network: ws
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: 1.proxy2.us.ci.
+- type: vless
+  name: 🇯🇵_日本 (5)
+  server: 107.191.53.86
+  port: 4798
+  uuid: 16a5e4f6-246f-406d-9787-1b5686a97cbc
+  udp: true
+  tls: true
+  servername: jln31qtswdkut5.60kohcognywybguuq3ouc818oofnxfvn35daott.workers.dev
+  sni: jln31qtswdkut5.60kohcognywybguuq3ouc818oofnxfvn35daott.workers.dev
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: jln31qtswdkut5.60kohcognywybguuq3ouc818oofnxfvn35daott.workers.dev
+- type: vless
+  name: 🇺🇸_美国 (36)
+  server: 172.66.0.172
+  port: 2083
+  uuid: d342d11e-d424-4583-b36e-524ab1f0afa4
+  udp: true
+  tls: true
+  servername: wk1.f1w.de5.net
+  sni: wk1.f1w.de5.net
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: wk1.f1w.de5.net
+- type: vless
+  name: 🇲🇩_摩尔多瓦
+  server: 185.153.198.86
+  port: 443
+  uuid: a1de0630-5786-48a0-84f6-dc6f2de10d6d
+  udp: true
+  tls: true
+  servername: vlso5.1d.mom
+  sni: vlso5.1d.mom
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /socks5=888:888@hkip.1d.mom:1080
+    headers:
+      Host: vlso5.1d.mom
+- type: vless
+  name: 🇺🇸_美国 (37)
+  server: 129.153.71.28
+  port: 28863
+  uuid: b3a15df4-c8ad-4e98-b427-7a679aee2b18
+  udp: true
+  tls: true
+  servername: 8n9qi6t-owl.gevc9s4n60cc3wzcmwhjyezydpmbchocxp.workers.dev
+  sni: 8n9qi6t-owl.gevc9s4n60cc3wzcmwhjyezydpmbchocxp.workers.dev
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: 8n9qi6t-owl.gevc9s4n60cc3wzcmwhjyezydpmbchocxp.workers.dev
+- type: trojan
+  name: 🇷🇸_塞尔维亚
+  server: 178.208.86.182
+  port: 443
+  password: f426d3c9-fb43-43c0-868b-898dfa451a74
+  udp: true
+  tls: true
+  servername: likejennie.pages.dev
+  sni: likejennie.pages.dev
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+- type: vless
+  name: 🇹🇼_台湾 (11)
+  server: 154.40.61.186
+  port: 8443
+  uuid: b69cf773-da16-486e-afce-a45b94f998b3
+  udp: true
+  tls: true
+  servername: senflarelink-node-wj1gsa.pages.dev
+  sni: senflarelink-node-wj1gsa.pages.dev
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /flow=fp=chrome
+    headers:
+      Host: senflarelink-node-wj1gsa.pages.dev
+- type: vless
   name: 🇷🇺_俄罗斯 (20)
   server: bookend.filnex.baby
   port: 443
@@ -2068,6 +2243,81 @@ proxies:
     path: /api/de1/stream
     headers:
       Host: bookend.filnex.baby
+- type: vless
+  name: 🇨🇾_塞浦路斯
+  server: 213.111.177.107
+  port: 443
+  uuid: a1de0630-5786-48a0-84f6-dc6f2de10d6d
+  udp: true
+  tls: true
+  servername: vlso5.1d.mom
+  sni: vlso5.1d.mom
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /socks5=888:888@hkip.1d.mom:1080
+    headers:
+      Host: vlso5.1d.mom
+- type: vless
+  name: 🇮🇳_印度 (3)
+  server: xray-ikmqcro3-rapid-river-6.cloady.io
+  port: 443
+  uuid: 213224a4-6cd1-b7f4-8bbc-4f50e5ed847b
+  udp: true
+  tls: true
+  servername: xray-ikmqcro3-rapid-river-6.cloady.io
+  sni: xray-ikmqcro3-rapid-river-6.cloady.io
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /c54a815e676d9acc
+- type: vless
+  name: 🇮🇳_印度 (4)
+  server: xray-dmr3b3hy-calm-maple-7.cloady.io
+  port: 443
+  uuid: 06a5afa1-2bbc-a5d1-1770-becd1089c636
+  udp: true
+  tls: true
+  servername: xray-dmr3b3hy-calm-maple-7.cloady.io
+  sni: xray-dmr3b3hy-calm-maple-7.cloady.io
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /0175469f14317d82
+- type: vless
+  name: 🇿🇦_南非 (2)
+  server: 139.84.242.103
+  port: 443
+  uuid: a1de0630-5786-48a0-84f6-dc6f2de10d6d
+  udp: true
+  tls: true
+  servername: vlso5.1d.mom
+  sni: vlso5.1d.mom
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /socks5=888:888@hkip.1d.mom:1080
+    headers:
+      Host: vlso5.1d.mom
+- type: vless
+  name: 🇷🇺_俄罗斯 (25)
+  server: xinnusvpn.duckdns.org
+  port: 8443
+  uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
+  udp: true
+  tls: true
+  servername: xinnusvpn.duckdns.org
+  sni: xinnusvpn.duckdns.org
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /wsnl
+    headers:
+      Host: xinnusvpn.duckdns.org
 - type: vless
   name: 🇻🇳_越南
   server: 221.133.21.135
@@ -2099,6 +2349,21 @@ proxies:
   reality-opts:
     public-key: tmiOsPsVgiWU7usQWetCpVdEp3ZTWl9tPY-r399JdCs
     short-id: b725584749527b07
+- type: vless
+  name: 🇩🇪_德国 (8)
+  server: 93.123.101.198
+  port: 443
+  uuid: a346c521-7a7f-452b-9356-a4893feb5982
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: de14-r.bankai.party
+  sni: de14-r.bankai.party
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: FWitre1jinQR7qz5HQ0q2Q4Gg9xA9B0SyizCziN7Ch0
+    short-id: ''
 - type: vless
   name: 🇩🇪_德国 (10)
   server: 78.17.215.141
@@ -2136,6 +2401,21 @@ proxies:
   tls: true
   skip-cert-verify: true
 - type: vless
+  name: 🇩🇪_德国 (14)
+  server: leviko-de5717.shopingggg.ir
+  port: 443
+  uuid: a346c521-7a7f-452b-9356-a4893feb5982
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: ee1-r.bankai.party
+  sni: ee1-r.bankai.party
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: FWitre1jinQR7qz5HQ0q2Q4Gg9xA9B0SyizCziN7Ch0
+    short-id: 457fab2ac885dbe0
+- type: vless
   name: 🇩🇪_德国 (16)
   server: leviko-de9982.shopingggg.ir
   port: 443
@@ -2150,6 +2430,21 @@ proxies:
   reality-opts:
     public-key: FWitre1jinQR7qz5HQ0q2Q4Gg9xA9B0SyizCziN7Ch0
     short-id: 457fab2ac885dbe0
+- type: vless
+  name: 🇺🇸_美国 (10)
+  server: 150.241.87.52
+  port: 443
+  uuid: ecc0e60a-f2cc-4266-8353-b228df89730a
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: pl.galacticworld.online
+  sni: pl.galacticworld.online
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: GBO_paFyK9FihgPMH8r_vHa4IKMkSGfvAQ2fhPK_1H4
+    short-id: ''
 - type: vless
   name: 🇩🇪_德国 (19)
   server: 48.103.231.2
@@ -2256,6 +2551,21 @@ proxies:
   reality-opts:
     public-key: EUuZAVtneL8O7MgjETmHvOyInaxqJu2RD6hiFQdDPwk
     short-id: 0df067145606c0b0
+- type: vless
+  name: 🇳🇱_荷兰 (16)
+  server: 150.251.143.253
+  port: 443
+  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: 4935e4t.de25.h1clayd.click
+  sni: 4935e4t.de25.h1clayd.click
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: MzgB17ZFbKqs8pbC3EscTzHid_ENc-k_Cp6nXl-2knw
+    short-id: 6976d670818644cc
 - type: vmess
   name: 🇮🇷_伊朗
   server: Ir.wbzo.ir
@@ -2267,80 +2577,20 @@ proxies:
   tls: false
   skip-cert-verify: true
 - type: vless
-  name: 🇩🇪_德国 (29)
-  server: 7aa271t.es9.h1clayd.click
+  name: 🇳🇱_荷兰 (21)
+  server: 13.141.36.43
   port: 443
-  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
   flow: xtls-rprx-vision
   udp: true
   tls: true
-  servername: 7aa271t.es9.h1clayd.click
-  sni: 7aa271t.es9.h1clayd.click
-  skip-cert-verify: true
-  client-fingerprint: qq
-  reality-opts:
-    public-key: ZSmetD4e9QG5CiXhniHg5HJB68L4kwbgAkJmMHtVwEE
-    short-id: 42426c882c5fcd41
-- type: vless
-  name: 🇳🇱_荷兰 (20)
-  server: 144.31.203.145
-  port: 443
-  uuid: f4b08bf1-d9bd-4755-aa88-ba922282c608
-  flow: xtls-rprx-vision
-  udp: true
-  tls: true
-  servername: nemicro543.aidating.am
-  sni: nemicro543.aidating.am
-  skip-cert-verify: true
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: MAcch2LXcj3xo0ZZQIBvxS4GptpZ9ipzFNNn2BUa6mg
-    short-id: a54ec85c94547b17
-- type: vless
-  name: 🇳🇱_荷兰 (25)
-  server: 13.141.36.63
-  port: 443
-  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
-  flow: xtls-rprx-vision
-  udp: true
-  tls: true
-  servername: 4935e4t.de25.h1clayd.click
-  sni: 4935e4t.de25.h1clayd.click
-  skip-cert-verify: true
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: MzgB17ZFbKqs8pbC3EscTzHid_ENc-k_Cp6nXl-2knw
-    short-id: 6976d670818644cc
-- type: vless
-  name: 🇸🇨_塞舌尔 (7)
-  server: 196.196.149.80
-  port: 443
-  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
-  flow: xtls-rprx-vision
-  udp: true
-  tls: true
-  servername: 7aa271t.es1.h1clayd.click
-  sni: 7aa271t.es1.h1clayd.click
+  servername: 6bf329t.nl18.h1clayd.click
+  sni: 6bf329t.nl18.h1clayd.click
   skip-cert-verify: true
   client-fingerprint: chrome
   reality-opts:
-    public-key: ZSmetD4e9QG5CiXhniHg5HJB68L4kwbgAkJmMHtVwEE
-    short-id: 42426c882c5fcd41
-- type: vless
-  name: 🇸🇨_塞舌尔 (14)
-  server: 196.199.122.2
-  port: 443
-  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
-  flow: xtls-rprx-vision
-  udp: true
-  tls: true
-  servername: 7aa271t.es1.h1clayd.click
-  sni: 7aa271t.es1.h1clayd.click
-  skip-cert-verify: true
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: ZSmetD4e9QG5CiXhniHg5HJB68L4kwbgAkJmMHtVwEE
-    short-id: 42426c882c5fcd41
+    public-key: p35RUaaaItuoyNiCrLpGeStBUpEJMSiZ2AajdfhhmiM
+    short-id: 92aee92130b46fe2
 - type: vless
   name: 🇯🇵_日本 (6)
   server: jp2music.xyy123.win
@@ -2413,20 +2663,20 @@ proxies:
     public-key: KBPuCiAKJQQtlsodm5MIBFfYf-TGsrjCK5GGJzJJli4
     short-id: 6a3c0a718181
 - type: vless
-  name: 🇸🇨_塞舌尔 (40)
-  server: 196.196.148.90
+  name: 🇸🇨_塞舌尔 (35)
+  server: 196.196.148.76
   port: 443
   uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
   flow: xtls-rprx-vision
   udp: true
   tls: true
-  servername: 7aa271t.es9.h1clayd.click
-  sni: 7aa271t.es9.h1clayd.click
+  servername: 8a2e72t.nl20.h1clayd.shop
+  sni: 8a2e72t.nl20.h1clayd.shop
   skip-cert-verify: true
   client-fingerprint: firefox
   reality-opts:
-    public-key: ZSmetD4e9QG5CiXhniHg5HJB68L4kwbgAkJmMHtVwEE
-    short-id: 42426c882c5fcd41
+    public-key: VZS639V1i-35g7VXb9EoTYL-Srm7858sxcvFAunncmA
+    short-id: 8d0d0679f42ffd98
 - type: vless
   name: 🇩🇪_德国 (37)
   server: 153.56.230.6
@@ -2639,6 +2889,24 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: true
+- type: ss
+  name: 🇺🇸_美国 (23)
+  server: 15.204.247.244
+  port: 443
+  password: pKEW8JPByTVTLtM
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- type: hysteria2
+  name: 🇭🇰_香港 (6)
+  server: 23.141.172.229
+  port: 50541
+  password: ePPsH1bMFD
+  udp: true
+  servername: is1-ssl.mzstatic.com
+  sni: is1-ssl.mzstatic.com
+  skip-cert-verify: true
 - name: 🇭🇰 香港2|@ripaojiedian
   server: ibsdsf.df6h451rh.xin
   port: 443
@@ -2674,6 +2942,23 @@ proxies:
   udp: true
   sni: docs.microsoft.com
   skip-cert-verify: true
+- name: 🇭🇰 香港|@ripaojiedian
+  server: 216.236.51.44
+  port: 1891
+  type: vless
+  uuid: e9923122-5d88-43f1-8548-5771d7750ef5
+  tls: true
+  tfo: false
+  skip-cert-verify: true
+  servername: senflarelink-node-71i.pages.dev
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: senflarelink-node-71i.pages.dev
+    v2ray-http-upgrade: false
+  udp: true
 - type: hysteria
   name: 🇺🇸_US_美国_IPV4
   server: 137.175.82.42
@@ -2835,12 +3120,10 @@ proxies:
   servername: images.ctfassets.net
   sni: images.ctfassets.net
   skip-cert-verify: true
-- auth: 6ac6d17d-040c-4fab-940e-8f5d72c3fed6
-  name: '🇩🇪 德国 | DEU #14'
+- name: 🇺🇸 27@exclavevpn
   password: 6ac6d17d-040c-4fab-940e-8f5d72c3fed6
   port: 443
   server: 135.126.21.106
-  skip-cert-verify: true
   sni: de1-balance.rezproffx.ru
   tls: false
   type: hysteria2
@@ -2876,30 +3159,18 @@ proxies:
   sni: szqbx-ru-77dc.my-fade.cloud
   tls: false
   type: hysteria2
+- name: 🔷7@oneclickvpnkeys
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  port: 13337
+  server: 128.254.186.190
+  sni: mother-earth.fyi
+  tls: false
+  type: hysteria2
 - name: 🔷14@oneclickvpnkeys
   password: Cqx5aT9Zux
   port: 54706
   server: 185.200.199.179
   sni: 185.200.199.179
-  tls: false
-  type: hysteria2
-- name: ️⃣65@oneclickvpnkeys
-  obfs: salamander
-  obfs-password: HysteriaHowdy
-  password: HowdyHysteria2023w0W
-  port: 8443
-  server: hysteria.udpgw.com
-  skip-cert-verify: true
-  sni: sni-here.com#
-  tls: false
-  type: hysteria2
-- auth: Yuike2026cat
-  name: '🇯🇵 日本 | JPN #4'
-  password: Yuike2026cat
-  port: 8443
-  server: 43.130.234.128
-  skip-cert-verify: true
-  sni: 43-130-234-128.sslip.io
   tls: false
   type: hysteria2
 - name: 🇳🇱24@exclavevpn
@@ -2910,7 +3181,7 @@ proxies:
   sni: promo.betust.net
   tls: false
   type: hysteria2
-- name: 🏳[www.v2nodes.com] vless-
+- name: '🇧🇾[www.v2nodes.com] vless-BY-1... #1'
   network: ws
   port: 14430
   server: 95.128.71.79
@@ -2922,7 +3193,7 @@ proxies:
       Host: 95.128.71.79
     path: /vless
 - client-fingerprint: chrome
-  name: '🏳[www.v2nodes.com] vless- #8'
+  name: '🏳[www.v2nodes.com] vless- #11'
   network: ws
   port: 8443
   server: 172.64.154.113
@@ -2934,6 +3205,46 @@ proxies:
     headers:
       Host: freeceshi6.frii.site
     path: /proxyip=ProxyIP.JP.CMLiussss.net
+- client-fingerprint: chrome
+  name: '🇨🇦[www.v2nodes.com] vless-CA-1... #1'
+  network: ws
+  port: 2083
+  server: www.visa.com
+  servername: v4-77j.pages.dev
+  tls: true
+  type: vless
+  uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
+  ws-opts:
+    headers:
+      Host: v4-77j.pages.dev
+    path: /
+- name: 🇸🇬[www.v2nodes.com] vless-SG-9...
+  network: ws
+  port: 2053
+  server: 104.16.244.34
+  servername: cffq.pages.dev
+  tls: true
+  type: vless
+  uuid: 97514cec-cf70-42b1-9743-3f89122adc8e
+  ws-opts:
+    headers:
+      Host: cffq.pages.dev
+    path: /?ed=2560fp=chrome
+- alpn:
+  - http/1.1
+  client-fingerprint: firefox
+  name: '🏳[www.v2nodes.com] vless- #2'
+  network: ws
+  port: 443
+  server: sienna.merlano.monster
+  servername: sienna.merlano.monster
+  tls: true
+  type: vless
+  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
+  ws-opts:
+    headers:
+      Host: sienna.merlano.monster
+    path: /api/de4/stream
 - name: 🇫🇷[www.v2nodes.com] vless-FR-1...
   network: ws
   port: 80
@@ -2952,6 +3263,18 @@ proxies:
   tls: true
   type: vless
   uuid: a61ce788-6cfe-4bbe-9f81-155ea8fa8e16
+- name: '🏳[www.v2nodes.com] vless- #7'
+  network: ws
+  port: 443
+  server: 149.104.5.141
+  servername: byyzz.pages.dev
+  tls: true
+  type: vless
+  uuid: 0c492b73-98de-4ad2-bbe9-eb25661d17ac
+  ws-opts:
+    headers:
+      Host: byyzz.pages.dev
+    path: /?proxyip=proxyip.oracle.cmliussss.netfp=chrome
 - client-fingerprint: chrome
   name: 🇰🇷[www.v2nodes.com] vless-KR-1...
   network: ws
@@ -2968,7 +3291,7 @@ proxies:
 - client-fingerprint: chrome
   grpc-opts:
     grpc-service-name: 50a5f706c8ea4433838a207d435fbf031b008a9a
-  name: '🇳🇱[www.v2nodes.com] vless-NL-1... #2'
+  name: '🇳🇱[www.v2nodes.com] vless-NL-1... #1'
   network: grpc
   port: 443
   server: 51.194.118.38
@@ -2992,7 +3315,7 @@ proxies:
 - client-fingerprint: firefox
   grpc-opts:
     grpc-service-name: 138-124-86-230-sslip-io
-  name: '🇸🇪[www.v2nodes.com] vless-SE-1... #2'
+  name: '🇸🇪[www.v2nodes.com] vless-SE-1... #1'
   network: grpc
   port: 48115
   server: 138.124.86.230
@@ -3000,7 +3323,7 @@ proxies:
   tls: true
   type: vless
   uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
-- name: '🇸🇪[www.v2nodes.com] vless-SE-1... #3'
+- name: '🏳[www.v2nodes.com] vless- #9'
   network: ws
   port: 14430
   server: 5.178.109.174
@@ -3011,7 +3334,30 @@ proxies:
     headers:
       Host: 5.178.109.174
     path: /vless
-- name: 🇻🇳[www.v2nodes.com] vless-VN-1...
+- name: 🇸🇬[www.v2nodes.com] vless-SG-7...
+  network: ws
+  port: 2052
+  server: 104.18.109.147
+  tls: false
+  type: vless
+  uuid: c29d39bd-92a4-45db-bb61-56013998617c
+  ws-opts:
+    headers:
+      Host: www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com
+    path: /Telegram-XV2ry2?ed=2048
+- name: 🇸🇬[www.v2nodes.com] vless-SG-4...
+  network: ws
+  port: 8080
+  server: www.gov.se
+  servername: www.gov.se
+  tls: false
+  type: vless
+  uuid: 989d58b8-d2ea-4d28-b5ff-0f3cd078f2cf
+  ws-opts:
+    headers:
+      Host: sdf23g-billowing-moon-348e.mzm468gc.workers.dev
+    path: /
+- name: '🇻🇳[www.v2nodes.com] vless-VN-1... #1'
   port: 2086
   server: 150.95.109.109
   tls: false
@@ -3030,13 +3376,13 @@ proxies:
   server: 152.53.1.57
   type: ss
 - cipher: aes-256-gcm
-  name: 🇨🇦[www.v2nodes.com] ss-CA-1559...
+  name: 🏳[www.v2nodes.com] ss-
   password: zDNVedRFPQexG9v
   port: 445
   server: 51.222.141.125
   type: ss
 - cipher: aes-256-gcm
-  name: '🇨🇦[www.v2nodes.com] ss-CA-1559... #1'
+  name: 🇨🇦[www.v2nodes.com] ss-CA-1559...
   password: cdBIDV42DCwnfIN
   port: 8118
   server: 51.79.85.185
@@ -3084,43 +3430,37 @@ proxies:
   server: 57.129.113.16
   type: ss
 - cipher: aes-256-gcm
-  name: 🇫🇮[www.v2nodes.com] ss-FI-1621...
-  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
-  port: 40647
-  server: 213.176.92.148
-  type: ss
-- cipher: aes-256-gcm
   name: 🇫🇷[www.v2nodes.com] ss-FR-1616...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 23.162.152.22
   type: ss
 - cipher: aes-256-gcm
-  name: 🇫🇷[www.v2nodes.com] ss-FR-1615...
+  name: '🏳[www.v2nodes.com] ss- #3'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 38.109.228.110
   type: ss
 - cipher: aes-256-gcm
-  name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #1'
+  name: 🇫🇷[www.v2nodes.com] ss-FR-1615...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 167.17.64.27
   type: ss
 - cipher: aes-256-gcm
-  name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #2'
+  name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 172.99.189.142
   type: ss
 - cipher: aes-256-gcm
-  name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #3'
+  name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #2'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 167.17.64.175
   type: ss
 - cipher: aes-256-gcm
-  name: '🏳[www.v2nodes.com] ss- #1'
+  name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #3'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 167.17.64.22
@@ -3132,7 +3472,7 @@ proxies:
   server: 198.244.201.129
   type: ss
 - cipher: aes-256-gcm
-  name: '🇬🇧[www.v2nodes.com] ss-GB-1616... #1'
+  name: '🏳[www.v2nodes.com] ss- #4'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 198.244.202.215
@@ -3144,22 +3484,28 @@ proxies:
   server: 142.202.51.22
   type: ss
 - cipher: aes-256-gcm
-  name: '🇬🇧[www.v2nodes.com] ss-GB-1615... #1'
+  name: '🏳[www.v2nodes.com] ss- #5'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 38.114.120.221
   type: ss
 - cipher: aes-256-gcm
-  name: 🇭🇰[www.v2nodes.com] ss-HK-1621...
-  password: AMok40FfaM+Ikwre16psBpVk6JHxsQZw
-  port: 8388
-  server: 209.248.57.105
+  name: 🇬🇧[www.v2nodes.com] ss-GB-1247...
+  password: RexnBgU7EV5ADxG
+  port: 7001
+  server: 94.156.250.148
   type: ss
 - cipher: aes-256-gcm
-  name: 🇮🇹[www.v2nodes.com] ss-IT-1623...
+  name: '🏳[www.v2nodes.com] ss- #7'
   password: itzvpn@321
   port: 8388
   server: 57.131.27.21
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇯🇵[www.v2nodes.com] ss-JP-1624...
+  password: '123456'
+  port: 5555
+  server: 47.245.40.193
   type: ss
 - cipher: chacha20-ietf-poly1305
   name: 🇳🇱[www.v2nodes.com] ss-NL-1618...
@@ -3174,7 +3520,7 @@ proxies:
   server: 151.241.19.36
   type: ss
 - cipher: aes-256-gcm
-  name: '🇳🇱[www.v2nodes.com] ss-NL-1614... #1'
+  name: '🏳[www.v2nodes.com] ss- #10'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 151.241.19.29
@@ -3192,10 +3538,16 @@ proxies:
   server: 82.38.31.216
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: '🏳[www.v2nodes.com] ss- #4'
+  name: '🇳🇱[www.v2nodes.com] ss-NL-1452... #1'
   password: k1dBOmOB4oqi7Ump37a1bQ
   port: 8080
   server: 82.38.31.207
+  type: ss
+- cipher: chacha20-ietf-poly1305
+  name: 🇳🇱[www.v2nodes.com] ss-NL-6585...
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  port: 8080
+  server: 82.38.31.194
   type: ss
 - cipher: chacha20-ietf-poly1305
   name: 🇳🇴[www.v2nodes.com] ss-NO-1220...
@@ -3209,8 +3561,14 @@ proxies:
   port: 18443
   server: 194.87.69.12
   type: ss
+- cipher: chacha20-ietf-poly1305
+  name: 🇷🇺[www.v2nodes.com] ss-RU-1163...
+  password: VVlAff77CnAU43Aoc5j15Y
+  port: 5112
+  server: 90.156.203.62
+  type: ss
 - cipher: aes-256-gcm
-  name: '🏳[www.v2nodes.com] ss- #6'
+  name: '🏳[www.v2nodes.com] ss- #11'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 138.199.55.243
@@ -3222,13 +3580,13 @@ proxies:
   server: 149.88.106.74
   type: ss
 - cipher: aes-256-gcm
-  name: '🏳[www.v2nodes.com] ss- #7'
+  name: '🏳[www.v2nodes.com] ss- #12'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 149.88.107.74
   type: ss
 - cipher: aes-256-gcm
-  name: '🇸🇬[www.v2nodes.com] ss-SG-1615... #1'
+  name: '🏳[www.v2nodes.com] ss- #13'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 149.88.107.47
@@ -3254,86 +3612,11 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: 🇰🇷KR_1|2.1MB/s
+- name: 🇰🇷KR_1|4.1MB/s
   port: 1080
   server: 59.11.209.162
   skip-cert-verify: true
   type: socks5
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: firefox
-  name: '🇩🇪 德国 | DEU #5'
-  network: xhttp
-  port: 443
-  server: pigment.merlano.monster
-  servername: fieldmark.merlano.monster
-  tls: true
-  type: vless
-  udp: true
-  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
-  xhttp-opts:
-    host: pigment.merlano.monster
-    mode: auto
-    path: /api/de2/sync
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: firefox
-  name: '🇩🇪 德国 | DEU #12'
-  network: xhttp
-  port: 443
-  server: copperplate.gerqix.online
-  servername: copperplate.gerqix.online
-  tls: true
-  type: vless
-  udp: true
-  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
-  xhttp-opts:
-    host: copperplate.gerqix.online
-    mode: auto
-    path: /api/de6/sync
-- alpn:
-  - http/1.1
-  client-fingerprint: firefox
-  name: '🇩🇪 德国 | DEU #16'
-  network: ws
-  port: 443
-  server: sienna.merlano.monster
-  servername: sienna.merlano.monster
-  tls: true
-  type: vless
-  udp: true
-  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
-  ws-opts:
-    headers:
-      Host: sienna.merlano.monster
-    path: /api/de4/stream
-- alterId: 0
-  cipher: auto
-  name: '🇭🇰 香港 | HKG #1'
-  network: ws
-  port: 44867
-  server: 47.244.120.197
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  udp: true
-  uuid: 845e6b08-2919-4290-ade0-5dc7dcea59ca
-  ws-opts:
-    headers:
-      Host: 47.244.120.197
-    path: /arki
-- auth: 8JyKbwVKjhMSF8b1WjuIpImoXKUCfn6
-  name: '🇺🇸 美国 | USA #3'
-  password: 8JyKbwVKjhMSF8b1WjuIpImoXKUCfn6
-  port: 443
-  server: 23.94.78.254
-  skip-cert-verify: true
-  sni: dl2.yuanshicheng.com
-  tls: false
-  type: hysteria2
-  udp: true
 - name: BE_speednode_0001
   port: 443
   server: 146.70.123.98
@@ -3348,6 +3631,177 @@ proxies:
   skip-cert-verify: true
   tls: true
   type: http
+  udp: true
+- name: GB_speednode_0008
+  port: 443
+  server: 212.102.63.31
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: NL_speednode_0014
+  port: 443
+  server: 149.36.51.129
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: NL_speednode_0021
+  password: None
+  port: 9002
+  server: 84.17.47.148
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: NN_speednode_0023
+  password: exaxgqkKkd0TAMrCxeonWg==
+  port: 443
+  server: usgp1-cdn-route.couldflare-cdn.com
+  tls: true
+  type: http
+  udp: true
+  username: mrwdfNTD8M79LCukCieldrqZWqs=
+- name: 🇺🇸US_2|1.1MB/s
+  port: 9443
+  server: 38.95.111.226
+  skip-cert-verify: true
+  tls: true
+  type: http
+- name: 🇺🇸US_3|2.0MB/s
+  password: l1tlrdx52v
+  port: 62000
+  server: 66.253.2.69
+  type: socks5
+  username: u_rb1dba2
+- name: 🇺🇸US_4|3.2MB/s
+  password: 'null'
+  port: 9002
+  server: 138.199.35.219
+  skip-cert-verify: true
+  sni: 138.199.35.219
+  tls: true
+  type: http
+  username: 'null'
+- name: 🇺🇸US_5|2.5MB/s
+  port: 443
+  server: 149.88.21.129
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: 🇷🇴RO_1|3.9MB/s
+  port: 9002
+  server: 193.176.84.31
+  skip-cert-verify: true
+  sni: www.bing.com
+  tls: true
+  type: http
+- name: 🇺🇸US_6|1.5MB/s
+  port: 443
+  server: 149.34.248.65
+  skip-cert-verify: true
+  sni: 149.34.248.65
+  tls: true
+  type: http
+- name: 🇺🇸US_7|3.0MB/s
+  port: 9002
+  server: 138.199.35.200
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: 🇹🇭TH_1|1.1MB/s
+  password: YlRoWvE0dL_cUqS94wPeKnA4
+  port: 62000
+  server: 87.84.49.140
+  skip-cert-verify: true
+  type: socks5
+  username: ks878449260d
+- ip: 172.16.0.2/32
+  ipv6: 2606:4700:110:8e4e:939b:b987:39aa:c46c/128
+  mtu: 1280
+  name: 🇨🇳CN_1|1.8MB/s
+  port: 928
+  private-key: OEysS/3kryZt7O/RobQFlmPatDWuUl9bwef0IoMX/Uo=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 0
+  - 0
+  - 0
+  server: 8.6.112.23
+  type: wireguard
+  udp: true
+- ip: 172.16.0.2/32
+  ipv6: 2606:4700:110:87d9:118e:a4cc:8d4d:f827/128
+  mtu: 1280
+  name: 🇨🇳CN_2|2.5MB/s
+  port: 1387
+  private-key: x54c2sqnoNG/zWZxtShcWQqc9qMbPrp0bZw1TehnbaY=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 0
+  - 0
+  - 0
+  server: 8.6.112.251
+  type: wireguard
+  udp: true
+- ip: 172.16.0.2/32
+  keepalive: '5'
+  mtu: 1280
+  name: 🇨🇳CN_3|1.9MB/s
+  persistent-keepalive: '5'
+  port: 987
+  presharedkey: ''
+  private-key: GJTd46xB/fjfi6vyJmpxUiNrNdjZTW0Qhi7b0PkER1Y=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 175
+  - 93
+  - 41
+  server: 188.114.97.6
+  type: wireguard
+  udp: true
+  wnoise: quic
+  wnoisecount: '15'
+  wnoisedelay: 1-2
+  wpayloadsize: 5-10
+- name: 🇷🇴RO_2|1.1MB/s
+  port: 9002
+  server: 193.176.84.36
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 🇺🇸US_8|3.6MB/s
+  port: 443
+  server: 23.133.176.14
+  skip-cert-verify: true
+  tls: true
+  type: http
+- alpn:
+  - http/1.1
+  client-fingerprint: edge
+  name: '🇳🇱 荷兰 | NLD #5'
+  network: ws
+  port: 443
+  server: 5.23.53.44
+  servername: baza221.wba-pn.ru
+  tls: true
+  type: vless
+  udp: true
+  uuid: 62713f49-9138-410b-b249-7a53c843c5d2
+  ws-opts:
+    path: /
+- name: 🇺🇸 美国 | USA 6
+  password: e747a3a6-1759-4211-a759-75e0ef2ea52b
+  port: 443
+  server: signal.lovehk.xyz
+  skip-cert-verify: true
+  sni: signal.lovehk.xyz
+  type: anytls
   udp: true
 - name: DK_speednode_0004
   port: 9002
@@ -3378,13 +3832,6 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: GB_speednode_0008
-  port: 443
-  server: 212.102.63.31
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
 - name: IE_speednode_0009
   port: 443
   server: 34.249.214.108
@@ -3399,22 +3846,6 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: NL_speednode_0014
-  port: 443
-  server: 149.36.51.129
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: NL_speednode_0015
-  password: 'null'
-  port: 9002
-  server: 84.17.47.148
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
 - name: NL_speednode_0016
   password: 'null'
   port: 9002
@@ -3456,14 +3887,6 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: NN_speednode_0023
-  password: exaxgqkKkd0TAMrCxeonWg==
-  port: 443
-  server: usgp1-cdn-route.couldflare-cdn.com
-  tls: true
-  type: http
-  udp: true
-  username: mrwdfNTD8M79LCukCieldrqZWqs=
 - name: RO_speednode_0024
   password: None
   port: 9002
@@ -3472,61 +3895,249 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: 🇩🇪 德国 | DEU 4
-  server: 91.107.185.86
-  port: 16893
-  type: vless
-  uuid: 80256d6f-7cd3-4a3a-8df6-2981e52551dc
-  tls: true
-  reality-opts:
-    public-key: dpmXAfLC6-Sf6cPjkQKGx_NliRQRFZ_oUiiPA5ALW0I
-    short-id: 849711f2b99d1176
-  servername: play.google.com
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
-- name: 🇪🇸 西班牙 | ESP
-  server: 194.58.60.228
+- name: 🇩🇪 德国 | DEU 2
+  server: pebble.gerqix.online
   port: 443
   type: vless
-  uuid: bbbee51e-021e-4e65-ba03-bf7de175116f
+  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
   tls: true
-  reality-opts:
-    public-key: PVlnR_I9tZ8hKhOHW6ySpSofhsaShcBQ_JV2-0TePVA
-    short-id: c5548af15927b698
-  servername: node43.lmdscdn.ru
-  client-fingerprint: edge
+  alpn:
+  - h2
+  servername: windlass.gerqix.online
+  client-fingerprint: firefox
   network: grpc
   grpc-opts:
     grpc-mode: gun
-    grpc-service-name: livestreamcontent
+    grpc-service-name: glush.de2.v1
   udp: true
-- name: 🇮🇩 印尼 | IDN
-  server: 130.94.95.126
+- name: 🇩🇪 德国 | DEU 7
+  server: pigment.merlano.monster
   port: 443
   type: vless
-  uuid: ed94398f-893f-40c6-b14c-bf02b5f6be16
+  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
   tls: true
-  packet-encoding: xudp
-  reality-opts:
-    public-key: UT9tFQOdy54SeW_tg-XQN3QkGYoWUpO_88XFXijkrXc
-    short-id: 2da72ce6
-  servername: navi.bankrate.com
-  client-fingerprint: chrome
-  network: tcp
-- name: 🇹🇭 泰国 | THA
-  server: 130.94.25.12
+  alpn:
+  - h2
+  - http/1.1
+  servername: fieldmark.merlano.monster
+  client-fingerprint: firefox
+  network: xhttp
+  xhttp-opts:
+    path: /api/de2/sync
+    host: pigment.merlano.monster
+    mode: auto
+  udp: true
+- name: 🇩🇪 德国 | DEU 8
+  server: foliose.merlano.monster
   port: 443
   type: vless
-  uuid: ed94398f-893f-40c6-b14c-bf02b5f6be16
+  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
   tls: true
-  packet-encoding: xudp
+  alpn:
+  - http/1.1
+  servername: bookcloth.merlano.monster
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /api/de2/stream
+    headers:
+      Host: foliose.merlano.monster
+  udp: true
+- name: 🇩🇪 德国 | DEU 9
+  server: 109.94.164.74
+  port: 2080
+  type: vmess
+  uuid: b7e3e8af-d1ca-45da-a95f-8b9ad77398b1
+  alterId: 0
+  cipher: auto
+  tls: false
+  skip-cert-verify: true
+  udp: true
+- name: 🇩🇪 德国 | DEU 16
+  server: copperplate.gerqix.online
+  port: 443
+  type: vless
+  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
+  tls: true
+  alpn:
+  - h2
+  - http/1.1
+  servername: copperplate.gerqix.online
+  client-fingerprint: firefox
+  network: xhttp
+  xhttp-opts:
+    path: /api/de6/sync
+    host: copperplate.gerqix.online
+    mode: auto
+  udp: true
+- name: 🇩🇪 德国 | DEU 17
+  server: harbor.gerqix.online
+  port: 443
+  type: vless
+  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
+  tls: true
+  alpn:
+  - http/1.1
+  servername: moorhen.gerqix.online
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /api/de1/stream
+    headers:
+      Host: harbor.gerqix.online
+  udp: true
+- name: 🇩🇪 德国 | DEU 18
+  server: enter.toyotacamry2026.ir
+  port: 42130
+  type: vless
+  uuid: 2729e79d-1638-403d-b55c-83c2182a7ea0
+  tls: true
+  encryption: mlkem768x25519plus.native.0rtt.7uOyrccvTH3o41kiN6Rqh7gb3jyvBhcLGhaXL2e1K3o
+  servername: login.zanjanphone.ir
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: login.zanjanphone.ir
+  udp: true
+- name: 🇪🇪 爱沙尼亚 | EST 2
+  server: 82.202.182.12
+  port: 5269
+  type: vless
+  uuid: 0d4807a7-260b-4d66-a71e-5e793c46c66e
+  tls: true
   reality-opts:
-    public-key: UT9tFQOdy54SeW_tg-XQN3QkGYoWUpO_88XFXijkrXc
-    short-id: 2da72ce6
-  servername: navi.bankrate.com
+    public-key: dvue8xDyKMWNJELyMBrEYLy5SezehG_FOtDrDl-bVGQ
+    short-id: 9473acb8aaf08627
+  servername: max.ru
+  client-fingerprint: qq
+  network: tcp
+  udp: true
+- name: 🇰🇷 韩国 | KOR
+  server: 3.38.117.53
+  port: 443
+  type: hysteria2
+  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  auth: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  fingerprint: 89:61:86:FE:B2:0C:B7:40:31:87:A4:5F:F3:BD:5D:DC:8B:FB:DD:41:9D:77:9D:55:D7:86:18:9D:36:73:1A:69
+  sni: www.bing.com
+  skip-cert-verify: true
+- name: 🇰🇷 韩国 | KOR 2
+  server: 3.38.117.53
+  port: 8443
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  udp: true
+- name: 🇰🇷 韩国 | KOR 3
+  server: 3.38.117.53
+  port: 443
+  type: vless
+  uuid: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: DHOrfoin7TeRpnIoU3d6qT5Yrq3QPVFp49kApATA4iE
+    short-id: e04a526b0b09c765
+  servername: heimlab.kr
   client-fingerprint: chrome
   network: tcp
+  udp: true
+- name: 🇳🇱 荷兰 | NLD
+  server: 160.5.217.204
+  port: 80
+  type: vless
+  uuid: ecf6424f-b280-46c9-8522-08c814b3fb69
+  tls: false
+  network: ws
+  ws-opts:
+    path: /
+  udp: true
+- name: ProxyPool | 🇷🇺 俄罗斯 | RUS 2
+  server: 185.189.195.19
+  port: 443
+  type: vless
+  uuid: 00000000-0000-0001-0000-000000000000
+  tls: true
+  servername: ktbglppbcjbtwbwidu.fcloudservices.site
+  client-fingerprint: firefox
+  network: tcp
+  udp: true
+- name: 🇸🇬 新加坡 | SGP
+  server: 54.179.237.144
+  port: 443
+  type: vless
+  uuid: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: x8aCD8cJtkDvAjcRrcMG05MNiwh11LaKg70KIRvfN0g
+    short-id: 819a87bf1651bf44
+  servername: edgee.io
+  client-fingerprint: chrome
+  network: tcp
+  udp: true
+- name: 🇸🇬 新加坡 | SGP 2
+  server: 54.179.237.144
+  port: 443
+  type: hysteria2
+  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  auth: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  fingerprint: C1:FD:40:94:1F:91:9B:5C:78:96:24:40:97:F2:2D:9D:95:8E:62:5C:D9:58:B7:5F:34:CC:FA:42:18:1F:50:B2
+  sni: www.bing.com
+  skip-cert-verify: true
+- name: 🇸🇬 新加坡 | SGP 3
+  server: 54.179.237.144
+  port: 8443
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  udp: true
+- name: ProxyPool | 🇹🇼 🇨🇳 台湾 | TWN
+  server: mfjh645drfj1dr6j5.df6h451rh.xin
+  port: 443
+  type: anytls
+  password: 0324fbc29561
+  udp: true
+  sni: px.ads.linkedin.com
+  skip-cert-verify: true
+- name: 🇹🇼 🇨🇳 台湾 | TWN 2
+  server: theme.lovehk.xyz
+  port: 443
+  type: anytls
+  password: 5bf1456a-bcbd-4945-9adb-01a66c361d60
+  udp: true
+  sni: theme.lovehk.xyz
+  skip-cert-verify: true
+- name: 🇺🇸 美国 | USA 2
+  server: 141.193.213.20
+  port: 8443
+  type: vless
+  uuid: 131e581e-42c2-474d-a22f-91d19f5b4652
+  tls: true
+  servername: sg16.gigaray.store
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /gigaray
+    headers:
+      Host: sg16.gigaray.store
+  udp: true
+- name: 🇺🇸 美国 | USA 3
+  server: 177.1.187.227
+  port: 8443
+  type: vless
+  uuid: 8af1ac56-283b-4fc5-bb33-6892498a0592
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: R4druLIO_Vb9TrkYUUWsof5S4e5kwaAjh9qQob2kLlI
+    short-id: ''
+  servername: ofd.ru
+  client-fingerprint: edge
+  network: tcp
+  udp: true
 - name: 🇬🇧GB-82.38.31.189-0138 | 111.834MB
   server: 82.38.31.189
   port: 8080
@@ -3575,12 +4186,6 @@ proxies:
   type: ss
   cipher: chacha20-ietf-poly1305
   password: k1dBOmOB4oqi7Ump37a1bQ
-- name: 🇬🇧GB-82.38.31.194-0174 | 99.74MB
-  server: 82.38.31.194
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
 - name: 🇺🇸US-38.121.43.231-0150 | 94.798MB
   server: 38.121.43.231
   port: 19999
@@ -3599,6 +4204,12 @@ proxies:
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇬🇧GB-82.38.31.210-0139 | 81.83MB
+  server: 82.38.31.210
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
 - name: 🇺🇸US-169.197.142.68-0141 | 76.731MB
   server: 169.197.142.68
   port: 19999
@@ -3743,6 +4354,12 @@ proxies:
   type: ss
   cipher: chacha20-ietf-poly1305
   password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇪🇸ES-5.188.181.201-7414 | 0.941MB
+  server: 5.188.181.201
+  port: 9037
+  type: ss
+  cipher: aes-256-cfb
+  password: TN2YqghxeFDKZfLU
 - name: 🇪🇸ES-5.188.181.201-5224 | 0.847MB
   server: 5.188.181.201
   port: 9027
@@ -3773,12 +4390,12 @@ proxies:
   type: ss
   cipher: aes-256-cfb
   password: GA9KzeEgvfxNrgmM
-- name: 🇪🇸ES-5.188.181.201-0249 | 0.408MB
+- name: 🇪🇸ES-5.188.181.201-0241 | 0.409MB
   server: 5.188.181.201
-  port: 9014
+  port: 9005
   type: ss
   cipher: aes-256-cfb
-  password: KnJGad3FqTvjqbaX
+  password: ZET59LF6DvCC8KVt
 - name: 🇪🇸ES-5.188.181.201-0247 | 0.396MB
   server: 5.188.181.201
   port: 9025
@@ -3803,18 +4420,24 @@ proxies:
   type: ss
   cipher: chacha20-ietf-poly1305
   password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇪🇸ES-5.188.181.201-0239 | 0.0MB
+  server: 5.188.181.201
+  port: 9041
+  type: ss
+  cipher: aes-256-cfb
+  password: U6qnYRhfyDmn8sgn
 - name: 🇪🇸ES-5.188.181.201-0244 | 0.0MB
   server: 5.188.181.201
   port: 9001
   type: ss
   cipher: aes-256-cfb
   password: UkXRsXvR6buDMG2Y
-- name: 🇪🇸ES-5.188.181.201-0245 | 0.0MB
+- name: 🇪🇸ES-5.188.181.201-0248 | 0.0MB
   server: 5.188.181.201
-  port: 9054
+  port: 9011
   type: ss
   cipher: aes-256-cfb
-  password: VcFuyXvND2yQWSFY
+  password: M3t2ZEQcMGRWBjRa
 - name: 🇪🇸ES-5.188.181.201-0251 | 0.0MB
   server: 5.188.181.201
   port: 9031
@@ -3889,6 +4512,13 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
+- name: '🇩🇪ConfigV2RayNG '
+  type: ss
+  server: 193.29.139.234
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: 4a2rfixophdjffa8KVA4Aa
+  udp: true
 - name: '@ConfigV2RayNG'
   type: ss
   server: 200.102.179.179
@@ -3917,17 +4547,13 @@ proxies:
   cipher: aes-256-gcm
   password: itzvpn@321
   udp: true
-- name: IR 🇮🇷 | @Raydikalx | FC9333
-  type: vmess
-  server: 109.94.164.74
-  port: 2080
-  uuid: b7e3e8af-d1ca-45da-a95f-8b9ad77398b1
-  alterId: 0
-  cipher: auto
+- name: 'Channel id: @ConfigV2RayNG 🇺🇸'
+  type: ss
+  server: 15.204.247.244
+  port: 4444
+  cipher: aes-256-gcm
+  password: pKEW8JPByTVTLtM
   udp: true
-  tls: false
-  servername: ''
-  network: tcp
 - name: TH 🇹🇭 | @Raydikalx | 86FF76
   type: vmess
   server: 119.46.51.45
@@ -3950,10 +4576,54 @@ proxies:
   tls: false
   servername: 156.245.232.239
   network: ws
-- name: HK 🇭🇰 | @Raydikalx | 9643FA
+- name: HK 🇭🇰 | @Raydikalx | 666F64
   type: vmess
-  server: dog-hk.kunlun01dns.com
-  port: 21041
+  server: dog-jp.kunlun01dns.com
+  port: 21014
+  uuid: 9464ca40-dd75-3742-a628-d931a9f413b2
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  servername: ''
+  network: tcp
+- name: HK 🇭🇰 | @Raydikalx | 1A31E5
+  type: vmess
+  server: dog-jp.kunlun01dns.com
+  port: 21015
+  uuid: 9464ca40-dd75-3742-a628-d931a9f413b2
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  servername: ''
+  network: tcp
+- name: HK 🇭🇰 | @Raydikalx | 661359
+  type: vmess
+  server: dog-jp.kunlun01dns.com
+  port: 21016
+  uuid: 9464ca40-dd75-3742-a628-d931a9f413b2
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  servername: ''
+  network: tcp
+- name: HK 🇭🇰 | @Raydikalx | AFD0D5
+  type: vmess
+  server: dog-jp.kunlun01dns.com
+  port: 21017
+  uuid: 9464ca40-dd75-3742-a628-d931a9f413b2
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  servername: ''
+  network: tcp
+- name: HK 🇭🇰 | @Raydikalx | 8E87D4
+  type: vmess
+  server: dog-kr.kunlun01dns.com
+  port: 21004
   uuid: 9464ca40-dd75-3742-a628-d931a9f413b2
   alterId: 0
   cipher: auto
@@ -3972,10 +4642,21 @@ proxies:
   tls: false
   servername: ''
   network: tcp
-- name: HK 🇭🇰 | @Raydikalx | 19D444
+- name: HK 🇭🇰 | @Raydikalx | 77DB66
   type: vmess
-  server: dog-tw.kunlun01dns.com
-  port: 21037
+  server: dog-us.kunlun01dns.com
+  port: 21010
+  uuid: 9464ca40-dd75-3742-a628-d931a9f413b2
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  servername: ''
+  network: tcp
+- name: HK 🇭🇰 | @Raydikalx | CB4912
+  type: vmess
+  server: dog-us.kunlun01dns.com
+  port: 21011
   uuid: 9464ca40-dd75-3742-a628-d931a9f413b2
   alterId: 0
   cipher: auto
@@ -4081,6 +4762,62 @@ proxies:
     path: /api/de4/stream
     headers:
       Host: ''
+- name: 🆔ar14n24b 🔒 VL-WS-N/A ❔ XX 11ms
+  type: vless
+  server: 45.135.235.255
+  port: 443
+  uuid: 0b7337bf-dcff-432b-9ec6-b4fb6d22fc92
+  udp: true
+  network: ws
+  tls: true
+  servername: worker3.fivon81984.workers.dev
+  client-fingerprint: firefox
+  ws-opts:
+    path: /
+    headers:
+      Host: worker3.fivon81984.workers.dev
+- name: 🆔ar14n24b 🔒 VL-WS-N/A ❔ XX 161ms
+  type: vless
+  server: 80.240.18.227
+  port: 10051
+  uuid: 711b6476-63fc-4f01-b4e0-d44e17d79383
+  udp: true
+  network: ws
+  tls: true
+  servername: o-85ley6knn8ut.6nvkygqh144t7xtdyvh0y3o4gzo3ujhnk8n.workers.dev
+  client-fingerprint: chrome
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: o-85ley6knn8ut.6nvkygqh144t7xtdyvh0y3o4gzo3ujhnk8n.workers.dev
+- name: 🆔ar14n24b 🔒 VL-WS-N/A ❔ XX 152ms
+  type: vless
+  server: 68.183.72.92
+  port: 443
+  uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
+  udp: true
+  network: ws
+  tls: true
+  servername: v1-24z.pages.dev
+  client-fingerprint: chrome
+  ws-opts:
+    path: /
+    headers:
+      Host: v1-24z.pages.dev
+- name: 🆔ar14n24b 🔒 VL-WS-N/A ❔ XX 139ms
+  type: vless
+  server: 57.129.130.57
+  port: 52014
+  uuid: 201e0019-2e79-4147-8a09-e510d630abeb
+  udp: true
+  network: ws
+  tls: true
+  servername: wkytah9k8oggj60.qzfi0skkopy875xhtc0l9pwds.workers.dev
+  client-fingerprint: chrome
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: wkytah9k8oggj60.qzfi0skkopy875xhtc0l9pwds.workers.dev
 - name: 🆔ar14n24b 🔒 VL-TCP-N/A ❔ XX 159ms
   type: vless
   server: 45.194.66.177
@@ -4092,6 +4829,20 @@ proxies:
   servername: 31tawwo0.virtual-network.lol
   client-fingerprint: firefox
   flow: xtls-rprx-vision
+- name: 🆔ar14n24b 🔒 VL-WS-N/A ❔ XX 6ms
+  type: vless
+  server: 154.197.64.252
+  port: 443
+  uuid: a299e0aa-1613-476b-b488-8ee8337d9ae1
+  udp: true
+  network: ws
+  tls: true
+  servername: worker3.voxili9688.workers.dev
+  client-fingerprint: firefox
+  ws-opts:
+    path: /HGCmKaXbRNqpZqMv
+    headers:
+      Host: worker3.voxili9688.workers.dev
 - name: 🆔ar14n24b 🔒 VL-TCP- ❔ XX 145ms
   type: vless
   server: 51.158.206.19
@@ -4106,17 +4857,20 @@ proxies:
     public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
     short-id: '01'
   flow: xtls-rprx-vision
-- name: 🆔ar14n24b 🔓 VL-WS-N/A ❔ XX 65ms
+- name: 🆔ar14n24b 🔒 VL-TCP- ❔ XX down
   type: vless
-  server: 3h-unitedstates1.09vpn.com
-  port: 80
-  uuid: 18cf8db1-9f86-43f7-baa0-382efb7f2dfa
+  server: 85.90.197.220
+  port: 443
+  uuid: 8f704ed6-9a1a-4d04-94dd-1bff501716de
   udp: true
-  network: ws
-  ws-opts:
-    path: /vless/
-    headers:
-      Host: 3h-unitedstates1.09vpn.com
+  network: tcp
+  tls: true
+  servername: www.cloudflare.com
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: biNcdU5mywtNw-KyPpLHindBxdEyAolT1WJ26N0b7y4
+    short-id: 94acb54627612d43
+  flow: xtls-rprx-vision
 - name: 🆔ar14n24b 🔒 VL-TCP- ❔ XX 31ms
   type: vless
   server: 38.59.243.225
@@ -4212,6 +4966,20 @@ proxies:
     path: /proxyip
     headers:
       Host: freeceshi6.frii.site
+- name: 🆔v2ray1_ng 🔒 VL-TCP- ❔ XX 171ms
+  type: vless
+  server: 83.143.112.79
+  port: 443
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  udp: true
+  network: tcp
+  tls: true
+  servername: lesson10.schoolpizorbz.xyz
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: IL8J51YZ8vzSpHXhvBNQUnACZjGKuSYLIDPLH5tZ4BA
+    short-id: c9899c71959d69e4
+  flow: xtls-rprx-vision
 - name: 🆔configx2ray 🔒 VL-WS-N/A ❔ XX 6ms
   type: vless
   server: 162.159.254.201
@@ -4225,19 +4993,12 @@ proxies:
     path: /?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI
     headers:
       Host: freeceshi6.frii.site
-- name: US 🇺🇸 | @Raydikalx | 7BB59B
-  server: 67.220.73.178
-  port: 19999
+- name: US 🇺🇸 | @Raydikalx | 303539
+  server: 138.197.89.234
+  port: 28960
   type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: US 🇺🇸 | @Raydikalx | 8E071B
-  server: 38.64.138.135
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: chacha20-ietf-poly1305
+  password: DZRy4Q3QH0jUGfKFl2jDCZ
   udp: true
 - name: US 🇺🇸 | @Raydikalx | F51004
   server: 149.40.57.135
@@ -4246,13 +5007,6 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: US 🇺🇸 | @Raydikalx | 303539
-  server: 138.197.89.234
-  port: 28960
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: DZRy4Q3QH0jUGfKFl2jDCZ
-  udp: true
 - name: US 🇺🇸 | @Raydikalx | 9E759D
   server: 135.148.42.13
   port: 8388
@@ -4260,8 +5014,15 @@ proxies:
   cipher: aes-256-gcm
   password: itzvpn@321
   udp: true
-- name: US 🇺🇸 | @Raydikalx | 82FFED
-  server: 169.197.140.247
+- name: US 🇺🇸 | @Raydikalx | 8E071B
+  server: 38.64.138.135
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: US 🇺🇸 | @Raydikalx | 7BB59B
+  server: 67.220.73.178
   port: 19999
   type: ss
   cipher: aes-256-gcm
@@ -4274,6 +5035,13 @@ proxies:
   cipher: aes-256-gcm
   password: lGqs95QkFHo2NV
   udp: true
+- name: US 🇺🇸 | @Raydikalx | 82FFED
+  server: 169.197.140.247
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: CA 🇨🇦 | @Raydikalx | F23C4D
   server: 184.107.106.77
   port: 8388
@@ -4281,8 +5049,29 @@ proxies:
   cipher: aes-256-gcm
   password: itzvpn@321
   udp: true
-- name: US 🇺🇸 | @Raydikalx | C6B1E2
-  server: 185.215.132.9
+- name: US 🇺🇸 | @Raydikalx | 21CA53
+  server: 207.244.243.12
+  port: 443
+  type: vless
+  uuid: a33f9fb8-51bb-46d0-8d3a-6b54fdc15943
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  servername: www.cloudflare.com
+  reality-opts:
+    public-key: 7pnL_m6XftDfRH5Lue-2zI1a0XWg-xcQd5F8m5lqChg
+    short-id: d5f348390b201e86
+  client-fingerprint: chrome
+  network: tcp
+- name: US 🇺🇸 | @Raydikalx | 26A368
+  server: 108.181.133.138
+  port: 443
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: H12pAAJYL
+  udp: true
+- name: US 🇺🇸 | @Raydikalx | 5312D2
+  server: 66.163.125.120
   port: 19999
   type: ss
   cipher: aes-256-gcm
@@ -4295,36 +5084,22 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: US 🇺🇸 | @Raydikalx | 5312D2
-  server: 66.163.125.120
+- name: US 🇺🇸 | @Raydikalx | C6B1E2
+  server: 185.215.132.9
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: US 🇺🇸 | @Raydikalx | 26A368
-  server: 108.181.133.138
-  port: 443
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: H12pAAJYL
-  udp: true
-- name: US 🇺🇸 | @Raydikalx | 275DD2
-  server: 38.143.66.146
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: US 🇺🇸 | @Raydikalx | DBEC27
-  server: 49.51.39.148
-  port: 443
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: LCvps-199-168-136-193-bak8443
   udp: true
 - name: US 🇺🇸 | @Raydikalx | 31EAE9
   server: 167.88.63.39
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: US 🇺🇸 | @Raydikalx | 275DD2
+  server: 38.143.66.146
   port: 19999
   type: ss
   cipher: aes-256-gcm
@@ -4336,6 +5111,27 @@ proxies:
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: US 🇺🇸 | @Raydikalx | 60AE7E
+  server: 108.181.9.202
+  port: 443
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: G5p6ww4o67HB
+  udp: true
+- name: US 🇺🇸 | @Raydikalx | DBEC27
+  server: 49.51.39.148
+  port: 443
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: LCvps-199-168-136-193-bak8443
+  udp: true
+- name: IE 🇮🇪 | @Raydikalx | 5A3869
+  server: 20.238.51.38
+  port: 443
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: i7Tu4lelgmoMDEVd
   udp: true
 - name: CA 🇨🇦 | @Raydikalx | D62691
   server: cf.090227.xyz
@@ -4350,29 +5146,62 @@ proxies:
     path: /vl-419032d7
     headers:
       Host: tiffany-capability-very-apartments.trycloudflare.com
-- name: US 🇺🇸 | @Raydikalx | 60AE7E
-  server: 108.181.9.202
+- name: CA 🇨🇦 | @Raydikalx | 12758A
+  server: cf.877774.xyz
   port: 443
+  type: vless
+  uuid: 53580685-9d8b-42ca-9b84-c93765d9b952
+  udp: true
+  tls: true
+  servername: institutes-creativity-cards-affairs.trycloudflare.com
+  network: ws
+  ws-opts:
+    path: /vl-53580685
+    headers:
+      Host: institutes-creativity-cards-affairs.trycloudflare.com
+- name: US 🇺🇸 | @Raydikalx | B25A0F
+  server: 199.7.140.201
+  port: 443
+  type: vless
+  uuid: a52ac672-0f5f-4070-b8fd-6b5685fc8004
+  udp: true
+  tls: true
+  servername: www.cloudflare.com
+  reality-opts:
+    public-key: LRAkgKlj5BPtVAGEIZfO5LvDZ5Eg91X0CBKIYhBC1jE
+    short-id: ''
+  client-fingerprint: chrome
+  network: tcp
+- name: FR 🇫🇷 | @Raydikalx | A4263F
+  server: 79.137.99.183
+  port: 19999
   type: ss
-  cipher: chacha20-ietf-poly1305
-  password: G5p6ww4o67HB
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: DE 🇩🇪 | @Raydikalx | 574608
+  server: 193.108.116.98
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: DE 🇩🇪 | @Raydikalx | 8C6947
+  server: 57.129.76.233
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: FR 🇫🇷 | @Raydikalx | 09B02F
+  server: leviko-fr5418.shopingggg.ir
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: US 🇺🇸 | @Raydikalx | 66830B
   server: 15.204.97.216
-  port: 23576
-  type: vless
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-  udp: true
-  tls: true
-  flow: xtls-rprx-vision
-  servername: fuck.rkn
-  reality-opts:
-    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-    short-id: '01'
-  client-fingerprint: chrome
-  network: tcp
-- name: US 🇺🇸 | @Raydikalx | 4CDCFE
-  server: 15.204.97.195
   port: 23576
   type: vless
   uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
@@ -4399,220 +5228,6 @@ proxies:
     short-id: '01'
   client-fingerprint: chrome
   network: tcp
-- name: US 🇺🇸 | @Raydikalx | B25A0F
-  server: 199.7.140.201
-  port: 443
-  type: vless
-  uuid: a52ac672-0f5f-4070-b8fd-6b5685fc8004
-  udp: true
-  tls: true
-  servername: www.cloudflare.com
-  reality-opts:
-    public-key: LRAkgKlj5BPtVAGEIZfO5LvDZ5Eg91X0CBKIYhBC1jE
-    short-id: ''
-  client-fingerprint: chrome
-  network: tcp
-- name: US 🇺🇸 | @Raydikalx | 21CA53
-  server: 207.244.243.12
-  port: 443
-  type: vless
-  uuid: a33f9fb8-51bb-46d0-8d3a-6b54fdc15943
-  udp: true
-  tls: true
-  flow: xtls-rprx-vision
-  servername: www.cloudflare.com
-  reality-opts:
-    public-key: 7pnL_m6XftDfRH5Lue-2zI1a0XWg-xcQd5F8m5lqChg
-    short-id: d5f348390b201e86
-  client-fingerprint: chrome
-  network: tcp
-- name: IE 🇮🇪 | @Raydikalx | 5A3869
-  server: 20.238.51.38
-  port: 443
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: i7Tu4lelgmoMDEVd
-  udp: true
-- name: US 🇺🇸 | @Raydikalx | A076C0
-  server: 66.94.113.190
-  port: 443
-  type: vless
-  uuid: 31ce0fbd-130b-4188-82ac-5db19bc9debd
-  udp: true
-  tls: true
-  flow: xtls-rprx-vision
-  servername: www.tesla.com
-  reality-opts:
-    public-key: 02Yg4to3gnD2VkzaE9qBZlhsMqzE_oL5tZETE-8yx1Q
-    short-id: 53050dd29221b30f
-  client-fingerprint: firefox
-  network: tcp
-- name: GB 🇬🇧 | @Raydikalx | FEB850
-  server: 66.163.117.245
-  port: 443
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: n87cM0Lv7Y3T
-  udp: true
-- name: CA 🇨🇦 | @Raydikalx | EBD44D
-  server: 104.20.0.89
-  port: 2053
-  type: vless
-  uuid: 5f4e9bd0-4c9a-416b-92c3-ca43174728de
-  udp: true
-  tls: true
-  servername: farsnewsir.pages.dev
-  client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: farsnewsir.pages.dev
-- name: FR 🇫🇷 | @Raydikalx | A4263F
-  server: 79.137.99.183
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: NL 🇳🇱 | @Raydikalx | D33906
-  server: 108.181.122.170
-  port: 443
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: CJmTCCx7Ltud
-  udp: true
-- name: NL 🇳🇱 | @Raydikalx | 668E03
-  server: 82.38.31.157
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  udp: true
-- name: CA 🇨🇦 | @Raydikalx | FE1CE6
-  server: 172.64.150.28
-  port: 443
-  type: vless
-  uuid: 53bbdad4-2f4e-45db-8df4-fa491a6a7227
-  udp: true
-  tls: true
-  servername: freeceshi6.frii.site
-  network: ws
-  ws-opts:
-    path: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
-    headers:
-      Host: freeceshi6.frii.site
-- name: DE 🇩🇪 | @Raydikalx | 8C6947
-  server: 57.129.76.233
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: NL 🇳🇱 | @Raydikalx | 89FEC3
-  server: 82.38.31.198
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: FR 🇫🇷 | @Raydikalx | 09B02F
-  server: leviko-fr5418.shopingggg.ir
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: NL 🇳🇱 | @Raydikalx | DE6B5F
-  server: 82.38.31.182
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: NL 🇳🇱 | @Raydikalx | 541F44
-  server: 82.38.31.183
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: NL 🇳🇱 | @Raydikalx | 169112
-  server: 82.38.31.220
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: NL 🇳🇱 | @Raydikalx | 036515
-  server: 82.38.31.215
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: DE 🇩🇪 | @Raydikalx | 574608
-  server: 193.108.116.98
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: DE 🇩🇪 | @Raydikalx | D27672
-  server: 185.226.172.8
-  port: 8008
-  type: ss
-  cipher: aes-256-gcm
-  password: XKFKl2rULjIp74
-  udp: true
-- name: CH 🇨🇭 | @Raydikalx | 68B652
-  server: 23.166.88.189
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: CH 🇨🇭 | @Raydikalx | F18D94
-  server: leviko-ch7340.shopingggg.ir
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: CH 🇨🇭 | @Raydikalx | AA8E82
-  server: leviko-ch0322.shopingggg.ir
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: NL 🇳🇱 | @Raydikalx | 70E494
-  server: 51.15.16.68
-  port: 2053
-  type: vless
-  uuid: 2e7c6265-6933-4a91-bd43-b4fd2e9566c8
-  udp: true
-  tls: true
-  servername: www.apple.com
-  reality-opts:
-    public-key: nyBUWOwOLHOrVSomGfHaPjt-lgbSGk-XSv89voR6T3o
-    short-id: e9272cf492b43a48
-  client-fingerprint: chrome
-  network: tcp
-- name: NL 🇳🇱 | @Raydikalx | 798A9E
-  server: 51.158.206.87
-  port: 23576
-  type: vless
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-  udp: true
-  tls: true
-  flow: xtls-rprx-vision
-  servername: fuck.rkn
-  reality-opts:
-    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-    short-id: '01'
-  client-fingerprint: chrome
-  network: tcp
 - name: US 🇺🇸 | @Raydikalx | 4A918D
   server: 18.144.176.31
   port: 443
@@ -4627,134 +5242,221 @@ proxies:
     short-id: 99d2b87fbd
   client-fingerprint: chrome
   network: tcp
-- name: NL 🇳🇱 | @Raydikalx | 8218BF
-  server: sc-thenetherlands2.09vpn.com
-  port: 80
-  type: vless
-  uuid: e73df646-1f62-41bf-8c50-653497d603d0
+- name: NL 🇳🇱 | @Raydikalx | 668E03
+  server: 82.38.31.157
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
   udp: true
-  tls: false
-  servername: SC-TheNetherlands2.09vpn.com
+- name: US 🇺🇸 | @Raydikalx | 4CDCFE
+  server: 15.204.97.195
+  port: 23576
+  type: vless
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  servername: fuck.rkn
+  reality-opts:
+    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
+    short-id: '01'
+  client-fingerprint: chrome
+  network: tcp
+- name: NL 🇳🇱 | @Raydikalx | 1D9E27
+  server: 82.38.31.178
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: NL 🇳🇱 | @Raydikalx | 541F44
+  server: 82.38.31.183
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: NL 🇳🇱 | @Raydikalx | DE6B5F
+  server: 82.38.31.182
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: GB 🇬🇧 | @Raydikalx | FEB850
+  server: 66.163.117.245
+  port: 443
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: n87cM0Lv7Y3T
+  udp: true
+- name: NL 🇳🇱 | @Raydikalx | 036515
+  server: 82.38.31.215
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: CH 🇨🇭 | @Raydikalx | 68B652
+  server: 23.166.88.189
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: NL 🇳🇱 | @Raydikalx | 169112
+  server: 82.38.31.220
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: CH 🇨🇭 | @Raydikalx | F18D94
+  server: leviko-ch7340.shopingggg.ir
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: IT 🇮🇹 | @Raydikalx | A4F4B6
+  server: leviko-it8672.shopingggg.ir
+  port: 8388
+  type: ss
+  cipher: aes-256-gcm
+  password: itzvpn@321
+  udp: true
+- name: NL 🇳🇱 | @Raydikalx | 5CFE52
+  server: 82.38.31.211
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: NL 🇳🇱 | @Raydikalx | 89FEC3
+  server: 82.38.31.198
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: CH 🇨🇭 | @Raydikalx | AA8E82
+  server: leviko-ch0322.shopingggg.ir
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: NL 🇳🇱 | @Raydikalx | D33906
+  server: 108.181.122.170
+  port: 443
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: CJmTCCx7Ltud
+  udp: true
+- name: CH 🇨🇭 | @Raydikalx | 1DCF4F
+  server: leviko-ch5965.shopingggg.ir
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: DE 🇩🇪 | @Raydikalx | D27672
+  server: 185.226.172.8
+  port: 8008
+  type: ss
+  cipher: aes-256-gcm
+  password: XKFKl2rULjIp74
+  udp: true
+- name: NL 🇳🇱 | @Raydikalx | 70E494
+  server: 51.15.16.68
+  port: 2053
+  type: vless
+  uuid: 2e7c6265-6933-4a91-bd43-b4fd2e9566c8
+  udp: true
+  tls: true
+  servername: www.apple.com
+  reality-opts:
+    public-key: nyBUWOwOLHOrVSomGfHaPjt-lgbSGk-XSv89voR6T3o
+    short-id: e9272cf492b43a48
+  client-fingerprint: chrome
+  network: tcp
+- name: NL 🇳🇱 | @Raydikalx | AA6F51
+  server: 51.158.206.87
+  port: 23576
+  type: vless
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  servername: fuck.rkn
+  reality-opts:
+    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
+    short-id: ''
+  client-fingerprint: chrome
+  network: tcp
+- name: US 🇺🇸 | @Raydikalx | C3D92E
+  server: news.bushyjenz.cyou
+  port: 42878
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: ijoUwfdnkz7mX4pWdkSpmEixTZCt2TRm1JDr4BSaBAWkLxYGoXBHXadFKY5D5ZfoVTwqsx46jCmEUDnQUizJDYrM7B5anhnu
+  udp: true
+- name: CA 🇨🇦 | @Raydikalx | FE1CE6
+  server: 172.64.150.28
+  port: 443
+  type: vless
+  uuid: 53bbdad4-2f4e-45db-8df4-fa491a6a7227
+  udp: true
+  tls: true
+  servername: freeceshi6.frii.site
   network: ws
   ws-opts:
-    path: /vless/
+    path: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
     headers:
-      Host: SC-TheNetherlands2.09vpn.com
-- name: JP 🇯🇵 | @Raydikalx | 4F82ED
-  server: 104.105.136.111
-  port: 1080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: 53dea5063dff45e4961fb9cba5d3f83a
-  udp: true
-- name: JP 🇯🇵 | @Raydikalx | 89A2A2
-  server: 8.211.131.30
-  port: 5555
-  type: ss
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: JP 🇯🇵 | @Raydikalx | DF6400
-  server: 8.216.10.204
-  port: 5555
-  type: ss
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: JP 🇯🇵 | @Raydikalx | 43302E
-  server: 8.216.18.189
-  port: 5555
-  type: ss
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: JP 🇯🇵 | @Raydikalx | 24274E
-  server: 8.216.9.151
-  port: 5555
-  type: ss
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: JP 🇯🇵 | @Raydikalx | FA5B93
-  server: 8.216.4.158
-  port: 5555
-  type: ss
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: JP 🇯🇵 | @Raydikalx | EE41A8
-  server: 8.211.154.126
-  port: 5555
-  type: ss
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: ES 🇪🇸 | @Raydikalx | 8BAF64
-  server: 108.181.121.178
-  port: 443
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: WSyL4XTwNsdv
-  udp: true
-- name: DE 🇩🇪 | @Raydikalx | 82D48F
-  server: 82.118.19.153
+      Host: freeceshi6.frii.site
+- name: DE 🇩🇪 | @Raydikalx | A70BFD
+  server: 144.31.125.60
   port: 443
   type: vless
-  uuid: adcaa148-7c66-4282-a81a-99ec8afa029d
+  uuid: 9015f0bc-2053-4ca1-9b9b-a018b97b32d2
   udp: true
   tls: true
   flow: xtls-rprx-vision
-  servername: www.cloudflare.com
+  servername: www.intel.com
   reality-opts:
-    public-key: Tiuy8om5Lk0pWL95-8LaFFTwH0vbURVMoOkaW9xGaiE
-    short-id: 670ed9f350bd8ee0
+    public-key: SVgtyuD9khylgHuB0treGekxVSHPOS-wPZTNHUf6zj8
+    short-id: 85c86a9863
   client-fingerprint: chrome
   network: tcp
-- name: DE 🇩🇪 | @Raydikalx | 7F5961
-  server: 94.130.237.57
-  port: 27154
+- name: CA 🇨🇦 | @Raydikalx | EBD44D
+  server: 104.20.0.89
+  port: 2053
   type: vless
-  uuid: d9d02f3e-c877-4a1f-990e-f2418777f745
+  uuid: 5f4e9bd0-4c9a-416b-92c3-ca43174728de
   udp: true
-  tls: false
-  network: grpc
-  grpc-opts:
-    grpc-service-name: Telegram=@AmyraxVPN
-- name: NL 🇳🇱 | @Raydikalx | CDB4EB
-  server: 87.199.205.28
+  tls: true
+  servername: farsnewsir.pages.dev
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: farsnewsir.pages.dev
+- name: US 🇺🇸 | @Raydikalx | A076C0
+  server: 66.94.113.190
   port: 443
   type: vless
-  uuid: 501a2da5-cb22-4a3f-915e-e3b821d1d62d
+  uuid: 31ce0fbd-130b-4188-82ac-5db19bc9debd
   udp: true
   tls: true
   flow: xtls-rprx-vision
-  servername: vkvd754.okcdn.ru
+  servername: www.tesla.com
   reality-opts:
-    public-key: W-9zyiOq287RtXVTZlTFbSDJ0Mx8joyBLJoA7ZE7eBw
-    short-id: ef1d3554c652a436
-  client-fingerprint: chrome
+    public-key: 02Yg4to3gnD2VkzaE9qBZlhsMqzE_oL5tZETE-8yx1Q
+    short-id: 53050dd29221b30f
+  client-fingerprint: firefox
   network: tcp
-- name: CZ 🇨🇿 | @Raydikalx | E19598
-  server: 195.123.245.241
-  port: 443
-  type: vless
-  uuid: 7c053ca8-38cc-45e2-930c-eda1fd66f903
-  udp: true
-  tls: true
-  flow: xtls-rprx-vision
-  servername: gateway.icloud.com
-  reality-opts:
-    public-key: hlY5ce1UsVIgE46y5PlEZhUsSaXUnCtoDLLaGrhInjw
-    short-id: 23d0950d60bc0d5b
-  client-fingerprint: chrome
-  network: tcp
-- name: JP 🇯🇵 | @Raydikalx | 8A0CAD
-  server: jp-telegram-khp25-viber-09773510813.premiumx.giize.com
-  port: 1080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: 53dea5063dff45e4961fb9cba5d3f83a
-  udp: true
 - name: US 🇺🇸 | @Raydikalx | 890C6B
   server: 48.102.174.147
   port: 443
@@ -4769,84 +5471,37 @@ proxies:
     short-id: 4e1a1a1c3d18869e
   client-fingerprint: chrome
   network: tcp
-- name: NL 🇳🇱 | @Raydikalx | 4EFD3A
-  server: 2.59.183.167
+- name: ES 🇪🇸 | @Raydikalx | 8BAF64
+  server: 108.181.121.178
   port: 443
-  type: vless
-  uuid: 301d514e-4aa0-47b0-ba44-a0cb891cd52f
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: WSyL4XTwNsdv
   udp: true
-  tls: true
-  servername: www.samsung.com
-  reality-opts:
-    public-key: OZVjfQBboTDTBw0baMFqzVPsVUI4FNQmspTEb0b0zW4
-    short-id: a1b2c3d4
-  client-fingerprint: chrome
-  network: tcp
-- name: LV 🇱🇻 | @Raydikalx | 289D87
-  server: 195.123.213.28
-  port: 443
+- name: DE 🇩🇪 | @Raydikalx | 7F5961
+  server: 94.130.237.57
+  port: 27154
   type: vless
-  uuid: 02fcc1a4-ee90-4970-8bbb-4ffaa8109d24
-  udp: true
-  tls: true
-  flow: xtls-rprx-vision
-  servername: www.cloudflare.com
-  reality-opts:
-    public-key: NMgy1XgCSXExOg6Tg8xG9lCWttMF6sjdpB41lZy6FWo
-    short-id: 5c256336e3b673fa
-  client-fingerprint: chrome
-  network: tcp
-- name: CA 🇨🇦 | @Raydikalx | E729FD
-  server: cf.cnno.de
-  port: 443
-  type: vless
-  uuid: b919e303-fc61-490b-932e-0db7ced5f4d4
-  udp: true
-  tls: true
-  servername: argo-n507-p20000.carolyn123.com
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: argo-n507-p20000.carolyn123.com
-- name: JP 🇯🇵 | @Raydikalx | AA31A8
-  server: 158.101.151.157
-  port: 443
-  type: vless
-  uuid: 66171cbe-0b4b-4b24-99f6-d5a822f4dc9a
-  udp: true
-  tls: true
-  flow: xtls-rprx-vision
-  servername: www.microsoft.com
-  reality-opts:
-    public-key: 99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8
-    short-id: 684c7531e599dec0
-  client-fingerprint: chrome
-  network: tcp
-- name: JP 🇯🇵 | @Raydikalx | 4A40F8
-  server: 23.27.11.86
-  port: 443
-  type: vless
-  uuid: e8a346c2-e14c-4f82-876f-367dc19ee541
-  udp: true
-  tls: true
-  flow: xtls-rprx-vision
-  servername: jp.burmy.xyz
-  client-fingerprint: chrome
-  network: tcp
-- name: SE 🇸🇪 | @Raydikalx | E8D198
-  server: 193.188.21.253
-  port: 14430
-  type: vless
-  uuid: 57f7772d-f5d6-4d8f-992d-5fa5e0d6da55
+  uuid: d9d02f3e-c877-4a1f-990e-f2418777f745
   udp: true
   tls: false
-  servername: 193.188.21.253
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: 193.188.21.253
+  network: grpc
+  grpc-opts:
+    grpc-service-name: Telegram=@AmyraxVPN
+- name: CZ 🇨🇿 | @Raydikalx | E19598
+  server: 195.123.245.241
+  port: 443
+  type: vless
+  uuid: 7c053ca8-38cc-45e2-930c-eda1fd66f903
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  servername: gateway.icloud.com
+  reality-opts:
+    public-key: hlY5ce1UsVIgE46y5PlEZhUsSaXUnCtoDLLaGrhInjw
+    short-id: 23d0950d60bc0d5b
+  client-fingerprint: chrome
+  network: tcp
 - name: BR 🇧🇷 | @Raydikalx | E98D93
   server: 172.233.27.145
   port: 64552
@@ -4861,20 +5516,278 @@ proxies:
     short-id: 1f2519bb96e5589c
   client-fingerprint: chrome
   network: tcp
-- name: US 🇺🇸 | @Raydikalx | C3D92E
-  server: news.bushyjenz.cyou
-  port: 42878
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: ijoUwfdnkz7mX4pWdkSpmEixTZCt2TRm1JDr4BSaBAWkLxYGoXBHXadFKY5D5ZfoVTwqsx46jCmEUDnQUizJDYrM7B5anhnu
-  udp: true
-- name: SG 🇸🇬 | @Raydikalx | 612946
-  server: leviko-sg3063.shopingggg.ir
-  port: 19999
+- name: JP 🇯🇵 | @Raydikalx | 0ABA16
+  server: 47.245.42.226
+  port: 5555
   type: ss
   cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  password: '123456'
   udp: true
+- name: JP 🇯🇵 | @Raydikalx | 04EB8D
+  server: 47.74.17.125
+  port: 5555
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: CA 🇨🇦 | @Raydikalx | 2C5C59
+  server: 188.114.96.9
+  port: 443
+  type: vless
+  uuid: 2e305ebe-f6e6-4689-b32f-cd04ab5ff541
+  udp: true
+  tls: true
+  servername: IdB8ONMVbntuYT5t7t6cEJfw8vLrb.paGEs.DeV
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /vl/9yvcoLdzdOXLUYfH7r5gwJhu1CHrj
+    headers:
+      Host: idb8onmvbntuyt5t7t6cejfw8vlrb.pages.dev
+- name: JP 🇯🇵 | @Raydikalx | 36F42C
+  server: 8.216.8.135
+  port: 5555
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: DE 🇩🇪 | @Raydikalx | 3E17DA
+  server: 85.155.226.213
+  port: 2089
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: R02KmzzSD7PeZ_DosF87xZ7zIn8jLtyP
+  udp: true
+- name: JP 🇯🇵 | @Raydikalx | 470CF8
+  server: 47.91.15.111
+  port: 5555
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: JP 🇯🇵 | @Raydikalx | 6A3E30
+  server: 8.216.8.0
+  port: 5555
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: JP 🇯🇵 | @Raydikalx | 7650AA
+  server: 8.211.128.146
+  port: 5555
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: JP 🇯🇵 | @Raydikalx | DF6400
+  server: 8.216.10.204
+  port: 5555
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: JP 🇯🇵 | @Raydikalx | 220E71
+  server: 8.209.196.11
+  port: 5555
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: NL 🇳🇱 | @Raydikalx | CDB4EB
+  server: 87.199.205.28
+  port: 443
+  type: vless
+  uuid: 501a2da5-cb22-4a3f-915e-e3b821d1d62d
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  servername: vkvd754.okcdn.ru
+  reality-opts:
+    public-key: W-9zyiOq287RtXVTZlTFbSDJ0Mx8joyBLJoA7ZE7eBw
+    short-id: ef1d3554c652a436
+  client-fingerprint: chrome
+  network: tcp
+- name: JP 🇯🇵 | @Raydikalx | D9A12C
+  server: 47.91.18.202
+  port: 5555
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: JP 🇯🇵 | @Raydikalx | 0640DA
+  server: 8.216.17.52
+  port: 5555
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: SE 🇸🇪 | @Raydikalx | BA2884
+  server: leviko-se8320.shopingggg.ir
+  port: 8444
+  type: vless
+  uuid: 95580a09-cce7-4b62-af74-a514083ba9e4
+  udp: true
+  tls: true
+  servername: www.amd.com
+  reality-opts:
+    public-key: jgf0wWpgkEJZzu9wu45Ms33SNZpibtx507rpvzfz3mQ
+    short-id: 635a76c25a4b1820
+  client-fingerprint: chrome
+  network: xhttp
+  xhttp-opts:
+    path: /xh
+    host: www.amd.com
+    mode: stream-one
+- name: JP 🇯🇵 | @Raydikalx | EC5E49
+  server: 8.216.8.185
+  port: 5555
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: JP 🇯🇵 | @Raydikalx | 4A0C02
+  server: 8.216.3.160
+  port: 5555
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: JP 🇯🇵 | @Raydikalx | F554AD
+  server: 8.216.18.173
+  port: 5555
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: JP 🇯🇵 | @Raydikalx | D68081
+  server: 47.91.2.13
+  port: 5555
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: JP 🇯🇵 | @Raydikalx | E6B419
+  server: 47.74.40.243
+  port: 5555
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: NL 🇳🇱 | @Raydikalx | 8218BF
+  server: sc-thenetherlands2.09vpn.com
+  port: 80
+  type: vless
+  uuid: e73df646-1f62-41bf-8c50-653497d603d0
+  udp: true
+  tls: false
+  servername: SC-TheNetherlands2.09vpn.com
+  network: ws
+  ws-opts:
+    path: /vless/
+    headers:
+      Host: SC-TheNetherlands2.09vpn.com
+- name: JP 🇯🇵 | @Raydikalx | 21926D
+  server: 8.216.9.42
+  port: 5555
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: JP 🇯🇵 | @Raydikalx | BB3AD6
+  server: 8.216.5.89
+  port: 5555
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: LV 🇱🇻 | @Raydikalx | 289D87
+  server: 195.123.213.28
+  port: 443
+  type: vless
+  uuid: 02fcc1a4-ee90-4970-8bbb-4ffaa8109d24
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  servername: www.cloudflare.com
+  reality-opts:
+    public-key: NMgy1XgCSXExOg6Tg8xG9lCWttMF6sjdpB41lZy6FWo
+    short-id: 5c256336e3b673fa
+  client-fingerprint: chrome
+  network: tcp
+- name: JP 🇯🇵 | @Raydikalx | 80E313
+  server: 8.211.130.59
+  port: 5555
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: JP 🇯🇵 | @Raydikalx | E6FE7D
+  server: 8.216.18.170
+  port: 5555
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: JP 🇯🇵 | @Raydikalx | 528814
+  server: 8.216.9.154
+  port: 5555
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: JP 🇯🇵 | @Raydikalx | 4AAAE2
+  server: 8.209.249.205
+  port: 5555
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: JP 🇯🇵 | @Raydikalx | 409BAE
+  server: 8.209.222.150
+  port: 5555
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: JP 🇯🇵 | @Raydikalx | A6BF46
+  server: 8.209.198.176
+  port: 5555
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: JP 🇯🇵 | @Raydikalx | B58132
+  server: 8.216.8.176
+  port: 5555
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: SE 🇸🇪 | @Raydikalx | E8D198
+  server: 193.188.21.253
+  port: 14430
+  type: vless
+  uuid: 57f7772d-f5d6-4d8f-992d-5fa5e0d6da55
+  udp: true
+  tls: false
+  servername: 193.188.21.253
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: 193.188.21.253
+- name: CR 🇨🇷 | @Raydikalx | 1B71B2
+  server: 190.93.246.83
+  port: 443
+  type: trojan
+  password: GanNiNiangJiBai-Gun
+  udp: true
+  sni: ganniniang-hahaha.pages.dev
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: ganniniang-hahaha.pages.dev
 - name: FR 🇫🇷 | @Raydikalx | 18C941
   server: 83.243.86.189
   port: 443
@@ -4888,43 +5801,155 @@ proxies:
     short-id: 3d6eb45b18abfd6a
   client-fingerprint: chrome
   network: tcp
-- name: JP 🇯🇵 | @Raydikalx | 21926D
-  server: 8.216.9.42
+- name: DE 🇩🇪 | @Raydikalx | CF8239
+  server: s23.fusetea.ir
+  port: 2089
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: R02KmzzSD7PeZ_DosF87xZ7zIn8jLtyP
+  udp: true
+- name: DE 🇩🇪 | @Raydikalx | DAC809
+  server: S23.fusetea.ir
+  port: 2089
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: DVlt-OeAV4RiLMwT9e0T72nnFtMG2W3o
+  udp: true
+- name: CA 🇨🇦 | @Raydikalx | 5A591A
+  server: 104.17.70.206
+  port: 8443
+  type: vless
+  uuid: 3692de53-42e6-4aed-a522-40ec355dcd2f
+  udp: true
+  tls: true
+  servername: free.sahanwickramasinghe.com
+  client-fingerprint: edge
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.sahanwickramasinghe.com
+- name: DE 🇩🇪 | @Raydikalx | CC5AC0
+  server: 77.221.157.45
+  port: 443
+  type: vless
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  udp: true
+  tls: true
+  servername: 80cb66x.nl13.h1clayd.click
+  reality-opts:
+    public-key: jhVdP7NFUaEXGfrmOqJlMCHTvqn3fymbzPfPT6NO4i0
+    short-id: f72d4a2c7cbbacb1
+  client-fingerprint: chrome
+  network: xhttp
+  xhttp-opts:
+    path: /d610f026b146
+    host: 80cb66x.nl13.h1clayd.click
+    mode: auto
+- name: JP 🇯🇵 | @Raydikalx | AA31A8
+  server: 158.101.151.157
+  port: 443
+  type: vless
+  uuid: 66171cbe-0b4b-4b24-99f6-d5a822f4dc9a
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  servername: www.microsoft.com
+  reality-opts:
+    public-key: 99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8
+    short-id: 684c7531e599dec0
+  client-fingerprint: chrome
+  network: tcp
+- name: CZ 🇨🇿 | @Raydikalx | 1A733B
+  server: 103.200.28.8
+  port: 25812
+  type: vless
+  uuid: 893fdb90-b1a1-4235-8f0d-56aac1cfde9e
+  udp: true
+  tls: true
+  servername: cz2.jetstoreapp.ru
+  reality-opts:
+    public-key: 3g6uVc70EKi_XPzCTcZj_p77XJPpVUZvFNUPew4s0iU
+    short-id: 8643513c64b7f35e
+  client-fingerprint: chrome
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 7acacc2cc9d3
+- name: CZ 🇨🇿 | @Raydikalx | ED2DC7
+  server: 153.52.69.249
+  port: 443
+  type: vless
+  uuid: 7ad63b26-bf70-4872-8fab-ebaf73a1e19d
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  servername: cache-78.topp-con.xyz
+  reality-opts:
+    public-key: WVfpQqoeOrTtCq052_IOxvMv7RCWfLlAOxEfsH1aa2U
+    short-id: d5492c7a39515c65
+  client-fingerprint: chrome
+  network: tcp
+- name: JP 🇯🇵 | @Raydikalx | 4A40F8
+  server: 23.27.11.86
+  port: 443
+  type: vless
+  uuid: e8a346c2-e14c-4f82-876f-367dc19ee541
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  servername: jp.burmy.xyz
+  client-fingerprint: chrome
+  network: tcp
+- name: SG 🇸🇬 | @Raydikalx | 612946
+  server: leviko-sg3063.shopingggg.ir
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: RO 🇷🇴 | @Raydikalx | 2D3CEF
+  server: 38.79.154.181
+  port: 8443
+  type: vless
+  uuid: 640bc89e-24e6-415c-a995-a00d2835fb5f
+  udp: true
+  tls: true
+  servername: www.google.com
+  reality-opts:
+    public-key: bmPT_vmVF1Q3jWIl9TaMXxqb6Lt5aF3IgdMR1tjXg3M
+    short-id: 49d12c44b3fcce8a
+  client-fingerprint: chrome
+  network: xhttp
+  xhttp-opts:
+    path: /39865cd33a51
+    host: 38.79.154.181
+    mode: auto
+- name: FR 🇫🇷 | @Raydikalx | 42332A
+  server: 88.151.197.87
+  port: 2025
+  type: vless
+  uuid: 1697852e-cd5c-472d-b377-0def0f301d98
+  udp: true
+  tls: false
+  network: ws
+  ws-opts:
+    path: /
+- name: SG 🇸🇬 | @Raydikalx | 9AD57F
+  server: sg1.ssobfs.site
+  port: 8388
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: MmFkN
+  udp: true
+- name: JP 🇯🇵 | @Raydikalx | 41974C
+  server: 47.74.27.11
   port: 5555
   type: ss
   cipher: aes-256-gcm
   password: '123456'
   udp: true
-- name: JP 🇯🇵 | @Raydikalx | D68081
-  server: 47.91.2.13
-  port: 5555
-  type: ss
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: JP 🇯🇵 | @Raydikalx | 4AAAE2
-  server: 8.209.249.205
-  port: 5555
-  type: ss
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: JP 🇯🇵 | @Raydikalx | 98A01D
-  server: 8.216.17.189
-  port: 5555
-  type: ss
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: JP 🇯🇵 | @Raydikalx | 409BAE
-  server: 8.209.222.150
-  port: 5555
-  type: ss
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: JP 🇯🇵 | @Raydikalx | F554AD
-  server: 8.216.18.173
+- name: JP 🇯🇵 | @Raydikalx | 51D70B
+  server: 8.216.6.223
   port: 5555
   type: ss
   cipher: aes-256-gcm
@@ -4944,15 +5969,15 @@ proxies:
     short-id: 7f1e29593aa94ad1
   client-fingerprint: qq
   network: tcp
-- name: JP 🇯🇵 | @Raydikalx | 4FE7ED
-  server: 47.91.15.175
+- name: JP 🇯🇵 | @Raydikalx | 89A2A2
+  server: 8.211.131.30
   port: 5555
   type: ss
   cipher: aes-256-gcm
   password: '123456'
   udp: true
-- name: JP 🇯🇵 | @Raydikalx | F666C6
-  server: 47.91.16.50
+- name: JP 🇯🇵 | @Raydikalx | 24274E
+  server: 8.216.9.151
   port: 5555
   type: ss
   cipher: aes-256-gcm
@@ -4972,47 +5997,25 @@ proxies:
     path: /
     host: fortuna.masynbazar.ru
     mode: auto
-- name: CZ 🇨🇿 | @Raydikalx | ED2DC7
-  server: 153.52.69.249
+- name: JP 🇯🇵 | @Raydikalx | 78F51C
+  server: 8.216.9.217
+  port: 5555
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: RU 🇷🇺 | @Raydikalx | F82E71
+  server: 200.169.179.233
   port: 443
   type: vless
-  uuid: 7ad63b26-bf70-4872-8fab-ebaf73a1e19d
+  uuid: 38308ff1-5aa9-494f-a25a-0f2870d56b3e
   udp: true
   tls: true
-  flow: xtls-rprx-vision
-  servername: cache-78.topp-con.xyz
-  reality-opts:
-    public-key: WVfpQqoeOrTtCq052_IOxvMv7RCWfLlAOxEfsH1aa2U
-    short-id: d5492c7a39515c65
+  servername: vps3.nemnogogo.com
   client-fingerprint: chrome
-  network: tcp
-- name: FR 🇫🇷 | @Raydikalx | 42332A
-  server: 88.151.197.87
-  port: 2025
-  type: vless
-  uuid: 1697852e-cd5c-472d-b377-0def0f301d98
-  udp: true
-  tls: false
-  network: ws
-  ws-opts:
-    path: /
-- name: SE 🇸🇪 | @Raydikalx | BA2884
-  server: leviko-se8320.shopingggg.ir
-  port: 8444
-  type: vless
-  uuid: 95580a09-cce7-4b62-af74-a514083ba9e4
-  udp: true
-  tls: true
-  servername: www.amd.com
-  reality-opts:
-    public-key: jgf0wWpgkEJZzu9wu45Ms33SNZpibtx507rpvzfz3mQ
-    short-id: 635a76c25a4b1820
-  client-fingerprint: chrome
-  network: xhttp
-  xhttp-opts:
-    path: /xh
-    host: www.amd.com
-    mode: stream-one
+  network: grpc
+  grpc-opts:
+    grpc-service-name: mobile.api.Event
 - alpn:
   - h3
   auth-str: github.com/Alvin9999-newpac/fanqiang
@@ -5068,20 +6071,6 @@ proxies:
   skip-cert-verify: true
   tls: true
   type: http
-- name: D🔴🇺🇸hos[📺🎭🎵🎞️]_dokng.com_7e2a1103
-  port: 9443
-  server: 38.95.111.226
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_c52f2f9b
-  password: 'null'
-  port: 9002
-  server: 193.176.84.31
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: 'null'
 - name: D🔴🇯🇵hos[🤖💬🔮🧩]_dokng.com_9d3ee5ab
   port: 443
   server: fan.571589.xyz
@@ -5093,12 +6082,6 @@ proxies:
   skip-cert-verify: true
   tls: true
   type: http
-- name: D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_a6052a43
-  password: l1tlrdx52v
-  port: 62000
-  server: 66.253.2.69
-  type: socks5
-  username: u_rb1dba2
 - name: D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_834e9703
   port: 9002
   server: 193.176.84.37
@@ -5114,36 +6097,18 @@ proxies:
   tls: true
   type: http
   username: 'null'
-- name: D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_c6a884b6
+- name: D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_ffebf486
   password: 'null'
-  port: 9002
-  server: 138.199.35.219
-  skip-cert-verify: true
-  sni: 138.199.35.219
+  port: 443
+  server: fan.365747.xyz
+  sni: fan.365747.xyz
   tls: true
   type: http
   username: 'null'
-- name: D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_c8b57947
-  port: 9002
-  server: 193.176.84.36
-  skip-cert-verify: true
-  sni: www.bing.com
-  tls: true
-  type: http
 - name: D🔴🇪🇨hos[🤖💬🧩📺]_dokng.com_b7f302f8
   password: ''
   port: 9443
   server: 38.165.231.71
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: ''
-  x-toolall-mihomo: true
-- name: U⚪🏳️ukn_dokng.com_016d9dc7
-  password: ''
-  port: 443
-  server: 149.88.21.129
   skip-cert-verify: true
   tls: true
   type: http
@@ -5159,18 +6124,6 @@ proxies:
   tls: true
   type: http
   username: 'null'
-- name: A🟢🇹🇭res[💬🐙🔍]_dokng.com_441fecdf
-  password: fAgE2jqK
-  port: 42000
-  server: 151.246.108.69
-  type: socks5
-  username: h87527jJ
-- name: A🟢🇹🇭res_dokng.com_bf81894b
-  password: 1pB7HV6u
-  port: 42000
-  server: 151.246.109.158
-  type: socks5
-  username: AJ3d9gJw
 - name: A🟢🇸🇬res_dokng.com_903162eb
   password: ''
   port: 9443
@@ -5181,13 +6134,6 @@ proxies:
   udp: true
   username: ''
   x-toolall-mihomo: true
-- name: U⚪🏳️ukn_dokng.com_568f056a
-  port: 443
-  server: 149.34.248.65
-  skip-cert-verify: true
-  sni: 149.34.248.65
-  tls: true
-  type: http
 - name: A🟢🇹🇭res_dokng.com_021435aa
   password: YlRoWvE0dL_cUqS94wPeKnA4
   port: 62000
@@ -5210,16 +6156,6 @@ proxies:
   server: 103.184.113.236
   type: socks5
   username: qT46DZLv
-- name: D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_cc9cfe69
-  password: ''
-  port: 9002
-  server: 138.199.35.200
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: ''
-  x-toolall-mihomo: true
 - name: A🟢🇹🇭res_dokng.com_63f8b36e
   password: Ks4Iab43
   port: 42000
@@ -5252,144 +6188,101 @@ proxies:
   udp: true
   username: ''
   x-toolall-mihomo: true
-- name: JP - zhuhai.uk
-  type: http
-  server: fan.587475.xyz
-  port: 443
-  tls: true
-  skip-cert-verify: true
-- name: TH - zhuhai.uk
-  type: socks5
-  server: 109.66.136.242
-  port: 62000
-  username: r3ZzP8WW
-  password: zdnivBaI
-- name: MX - zhuhai.uk
-  type: socks5
-  server: 94.194.165.32
-  port: 62000
-  username: QyVdo5ks
-  password: lcFa8dTH
-- name: TH - zhuhai.uk 02
-  type: socks5
-  server: 168.222.8.119
-  port: 42000
-  username: JPjarpW3
-  password: ao3W5ZML
-- name: TH - zhuhai.uk 03
-  type: socks5
-  server: 87.84.49.140
-  port: 62000
-  username: ks878449260d
-  password: YlRoWvE0dL_cUqS94wPeKnA4
-- name: ID - zhuhai.uk
-  type: socks5
-  server: 203.84.138.59
-  port: 62000
-  username: 9tcjLp2W
-  password: RRWtX6XP
-- name: TH - zhuhai.uk 04
-  type: socks5
-  server: 82.47.154.22
-  port: 42000
-  username: userMGEj
-  password: KsySvCAP
-- name: TH - zhuhai.uk 05
-  type: socks5
-  server: 168.222.8.78
-  port: 42000
-  username: JPjarpW3
-  password: ao3W5ZML
-- name: MX - zhuhai.uk 02
-  type: socks5
-  server: 144.225.47.68
-  port: 42000
-  username: DJy1T0dt
-  password: sZnD8GTz
-- name: US - zhuhai.uk
-  type: socks5
-  server: 23.230.200.176
-  port: 62000
-  username: u1f0cijj
-  password: ppyefe3k
-- name: US - zhuhai.uk 02
-  type: http
-  server: 138.199.35.217
-  port: 9002
-  tls: true
-  skip-cert-verify: true
 - name: NL - zhuhai.uk
   type: http
-  server: 82.196.9.7
+  server: 103.97.88.154
   port: 443
-  username: testuser1
-  password: e4b72b531a2d10900519
+  username: 'null'
+  password: 'null'
   tls: true
-  sni: 52c40907.acsnet.co
+  sni: 103.97.88.154
   skip-cert-verify: true
-- name: CA - zhuhai.uk
+- name: US - zhuhai.uk
   type: http
-  server: 142.44.210.129
+  server: 129.153.93.183
   port: 443
   tls: true
-  sni: 142.44.210.129
   skip-cert-verify: true
-- name: ID - zhuhai.uk 02
+- name: US - zhuhai.uk 02
   type: http
-  server: 103.86.116.118
-  port: 443
+  server: 138.199.35.199
+  port: 9002
   tls: true
+  sni: 138.199.35.199
   skip-cert-verify: true
-- name: GR - zhuhai.uk
+- name: US - zhuhai.uk 03
   type: http
-  server: 149.22.85.78
+  server: 38.28.193.188
   port: 443
   tls: true
+  sni: 38.28.193.188
   skip-cert-verify: true
-- name: TW - zhuhai.uk
-  type: anytls
-  server: theme.lovehk.xyz
-  port: 443
-  password: 5bf1456a-bcbd-4945-9adb-01a66c361d60
-  udp: true
-  sni: theme.lovehk.xyz
-- name: KR - zhuhai.uk
-  type: socks5
-  server: 183.106.215.208
-  port: 1080
-- name: SG - zhuhai.uk
+- name: US - zhuhai.uk 04
   type: http
-  server: 154.26.139.24
+  server: 138.199.35.214
+  port: 9002
+  username: 'null'
+  password: None
+  tls: true
+  sni: 138.199.35.214
+  skip-cert-verify: true
+- name: JP - zhuhai.uk
+  type: http
+  server: 8.216.57.38
+  port: 443
+  tls: true
+  sni: 8.216.57.38
+  skip-cert-verify: true
+- name: HK - zhuhai.uk
+  type: http
+  server: fan.240104.xyz
+  port: 443
+  username: 'null'
+  password: 'null'
+  tls: true
+  skip-cert-verify: true
+- name: US - zhuhai.uk 05
+  type: http
+  server: 138.199.35.220
+  port: 9002
+  tls: true
+  sni: 138.199.35.220
+  skip-cert-verify: true
+- name: IL - zhuhai.uk
+  type: http
+  server: 62.90.77.30
   port: 443
   tls: true
   skip-cert-verify: true
-- name: 🇭🇰 香港_02 - v2raydog.com
-  server: 8.210.92.38
-  port: 443
+- name: ID - zhuhai.uk
   type: vless
-  udp: true
-  uuid: 4fc9dc3d-0d57-49e7-9bc0-e323165241bf
+  server: 130.94.95.126
+  port: 443
+  uuid: ed94398f-893f-40c6-b14c-bf02b5f6be16
   tls: true
-  skip-cert-verify: true
-  network: tcp
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: vhu6gifBQ8-hRzW1gqKFkEXDlQbf6Ex8kKj1FcxhmzA
-    short-id: d78318845237d9a9
-  servername: www.ebay.com
+  servername: navi.bankrate.com
   client-fingerprint: chrome
-- name: 🇭🇰 香港_03 - v2raydog.com
-  server: 8.217.1.203
+  reality-opts:
+    public-key: UT9tFQOdy54SeW_tg-XQN3QkGYoWUpO_88XFXijkrXc
+    short-id: 2da72ce6
+- name: US - zhuhai.uk 10
+  type: http
+  server: 107.91.88.70
   port: 8443
-  type: vless
-  udp: true
-  uuid: 8b17beac-b143-447d-aa68-14cbb121a602
   tls: true
   skip-cert-verify: true
-  network: tcp
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: 74P0QFvaK6B13rHsxR_t0lqRlg4YLuORD4VaHr5Jd38
-    short-id: 0bf55f64
-  servername: www.apple.com
-  client-fingerprint: chrome
+- name: US - zhuhai.uk 12
+  type: http
+  server: 138.199.35.211
+  port: 9002
+  username: 'null'
+  password: None
+  tls: true
+  sni: 138.199.35.211
+  skip-cert-verify: true
+- name: KR - zhuhai.uk
+  type: http
+  server: 152.69.230.221
+  port: 443
+  tls: true
+  skip-cert-verify: true
