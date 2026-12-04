@@ -63,20 +63,6 @@ proxies:
   udp: true
   sni: docs.microsoft.com
   skip-cert-verify: true
-- name: 英国1
-  type: socks5
-  server: 103.14.164.30
-  port: 42000
-  username: route164JIa2CBPxfy
-  password: VAwyJQX0iKMJiyCw5UVK9wGH
-- name: 日本1
-  server: im.frnhk.xyz
-  port: 443
-  type: anytls
-  password: 5d29cdae-ed6d-4db4-abc3-2e3eaa2e958a
-  udp: true
-  sni: im.frnhk.xyz
-  skip-cert-verify: true
 - name: 韩国1
   port: 1080
   server: 59.11.209.162
@@ -88,12 +74,6 @@ proxies:
   server: 87.84.49.245
   type: socks5
   username: ks878449260d
-- name: 韩国2
-  type: http
-  server: 152.69.230.221
-  port: 443
-  tls: true
-  skip-cert-verify: true
 - name: 台湾1
   server: er8u54dh.df6h451rh.xin
   port: 443
@@ -102,6 +82,13 @@ proxies:
   udp: true
   sni: px.ads.linkedin.com
   skip-cert-verify: true
+- cipher: aes-256-gcm
+  name: 美国2
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 137.184.89.151
+  type: ss
+  udp: true
 - name: 台湾2
   server: a54ge.df6h451rh.xin
   port: 443
@@ -111,13 +98,7 @@ proxies:
   udp: true
   sni: docs.microsoft.com
   skip-cert-verify: true
-- name: 英国2
-  type: socks5
-  server: 103.13.213.185
-  port: 42000
-  username: usercd7b
-  password: 7b2958
-- name: 英国3
+- name: 英国1
   type: socks5
   server: 221.133.22.195
   port: 62000
@@ -129,33 +110,13 @@ proxies:
   server: 104.234.70.82
   type: socks5
   username: rnt2L4XO
-- cipher: aes-256-gcm
-  name: 美国2
-  password: lGqs95QkFHo2NV
-  port: 5498
-  server: 15.204.246.111
-  type: ss
-  udp: true
 - name: 美国3
-  type: http
-  server: 137.175.22.29
-  port: 443
-  tls: true
-  skip-cert-verify: true
-- name: 美国4
   port: 443
   server: 172.64.69.89
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: 美国5
-  type: http
-  server: 138.199.35.209
-  port: 9002
-  tls: true
-  sni: 138.199.35.209
-  skip-cert-verify: true
 - name: 德国1
   password: 'null'
   port: 443
@@ -164,29 +125,21 @@ proxies:
   tls: true
   type: http
   username: 'null'
-- name: 美国6
-  type: http
-  server: 138.199.35.202
-  port: 9002
-  username: 'null'
-  password: None
-  tls: true
-  sni: 138.199.35.202
-  skip-cert-verify: true
-- name: 美国7
+- name: 美国4
   port: 9002
   server: 138.199.35.197
   skip-cert-verify: true
   tls: true
   type: http
-- name: 美国8
+- name: 美国5
   type: http
   server: 138.199.35.215
   port: 9002
+  username: 'null'
+  password: 'null'
   tls: true
-  sni: 138.199.35.215
   skip-cert-verify: true
-- name: 美国9
+- name: 美国6
   password: 'null'
   port: 9002
   server: 138.199.35.219
@@ -195,7 +148,7 @@ proxies:
   tls: true
   type: http
   username: 'null'
-- name: 美国10
+- name: 美国7
   password: 'null'
   port: 9002
   server: 138.199.35.198
@@ -204,7 +157,7 @@ proxies:
   tls: true
   type: http
   username: 'null'
-- name: 美国11
+- name: 美国8
   password: 'null'
   port: 9002
   server: 138.199.35.206
@@ -212,22 +165,7 @@ proxies:
   tls: true
   type: http
   username: 'null'
-- name: 美国12
-  type: http
-  server: 138.199.35.210
-  port: 9002
-  tls: true
-  sni: 138.199.35.210
-  skip-cert-verify: true
-- name: 美国13
-  port: 9443
-  server: 38.95.111.226
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: 美国14
+- name: 美国9
   type: vless
   network: ws
   server: 104.18.153.10
@@ -241,14 +179,22 @@ proxies:
     headers:
       Host: jp3.yohototo.top
     path: /tyxyws
-- name: 美国15
+- name: 美国10
+  port: 9443
+  server: 38.95.111.226
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: 美国11
   password: tta09q3b
   port: 62000
   server: 23.230.200.136
   skip-cert-verify: true
   type: socks5
   username: uqywawrz
-- name: 美国16
+- name: 美国12
   type: vless
   server: 104.21.219.160
   port: 443
@@ -262,13 +208,13 @@ proxies:
     path: /tyxyws
     headers:
       Host: jp3.yohototo.top
-- name: 美国17
+- name: 美国13
   port: 9002
   server: 138.199.35.195
   skip-cert-verify: true
   tls: true
   type: http
-- name: 美国18
+- name: 美国14
   password: ''
   port: 9002
   server: 138.199.35.212
@@ -278,7 +224,7 @@ proxies:
   udp: true
   username: ''
   x-toolall-mihomo: true
-- name: 美国19
+- name: 美国15
   password: gs4BXwT6SW
   port: 10988
   server: 154.26.192.123
@@ -290,7 +236,6 @@ proxy-groups:
   proxies:
   - 香港
   - 新加坡
-  - 日本
   - 美国
   - 台湾
   - 韩国
@@ -309,10 +254,6 @@ proxy-groups:
   proxies:
   - 新加坡1
   - 新加坡2
-- name: 日本
-  type: select
-  proxies:
-  - 日本1
 - name: 美国
   type: select
   proxies:
@@ -331,10 +272,6 @@ proxy-groups:
   - 美国13
   - 美国14
   - 美国15
-  - 美国16
-  - 美国17
-  - 美国18
-  - 美国19
 - name: 台湾
   type: select
   proxies:
@@ -344,13 +281,10 @@ proxy-groups:
   type: select
   proxies:
   - 韩国1
-  - 韩国2
 - name: 英国
   type: select
   proxies:
   - 英国1
-  - 英国2
-  - 英国3
 - name: 德国
   type: select
   proxies:
@@ -367,21 +301,17 @@ proxy-groups:
   - 新加坡1
   - 新加坡2
   - 香港1
-  - 英国1
-  - 日本1
   - 韩国1
   - 泰国1
-  - 韩国2
   - 台湾1
-  - 台湾2
-  - 英国2
-  - 英国3
-  - 泰国2
   - 美国2
+  - 台湾2
+  - 英国1
+  - 泰国2
   - 美国3
+  - 德国1
   - 美国4
   - 美国5
-  - 德国1
   - 美国6
   - 美国7
   - 美国8
@@ -392,10 +322,6 @@ proxy-groups:
   - 美国13
   - 美国14
   - 美国15
-  - 美国16
-  - 美国17
-  - 美国18
-  - 美国19
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
