@@ -38,16 +38,24 @@ proxies:
   udp: true
   tfo: false
   client-fingerprint: chrome
-- name: 新加坡1
-  password: Z5lvhmLqSc
-  port: 48994
-  server: 173.234.15.84
-  skip-cert-verify: true
-  sni: 173.234.15.84
-  type: trojan
+- type: hysteria2
+  name: 美国2
+  server: vps.wannian.fun
+  port: 8444
+  password: self:x6uDCwbYrdqPUcmotDvuGXOi
   udp: true
-- name: 新加坡2
-  server: matrix.phonicsindia.mobi
+  servername: vps.wannian.fun
+  sni: vps.wannian.fun
+  skip-cert-verify: false
+- name: 美国3
+  type: ss
+  server: 15.204.246.111
+  port: 5498
+  cipher: aes-256-gcm
+  password: lGqs95QkFHo2NV
+  udp: true
+- name: 新加坡1
+  server: 173.234.15.84
   port: 48994
   type: trojan
   password: Z5lvhmLqSc
@@ -63,17 +71,51 @@ proxies:
   udp: true
   sni: docs.microsoft.com
   skip-cert-verify: true
-- name: 韩国1
-  port: 1080
-  server: 59.11.209.162
+- type: trojan
+  name: 新加坡2
+  server: matrix.phonicsindia.mobi
+  port: 48994
+  password: Z5lvhmLqSc
+  udp: true
+  tls: true
+  servername: m.microsoft.com
+  sni: m.microsoft.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+- name: 日本1
+  server: im.frnhk.xyz
+  port: 443
+  type: anytls
+  password: 0ae9d5b6-3130-4c5f-8a2c-09532b5f7cd1
+  udp: true
+  sni: im.frnhk.xyz
   skip-cert-verify: true
-  type: socks5
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 美国4
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
+    short-id: c39cc7310a
+  server: 169.40.42.202
+  servername: yahoo.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
 - name: 泰国1
   password: YlRoWvE0dL_cUqS94wPeKnA4
   port: 62000
   server: 87.84.49.245
   type: socks5
   username: ks878449260d
+- name: 韩国1
+  type: http
+  server: 152.69.230.221
+  port: 443
+  tls: true
+  skip-cert-verify: true
 - name: 台湾1
   server: er8u54dh.df6h451rh.xin
   port: 443
@@ -82,13 +124,6 @@ proxies:
   udp: true
   sni: px.ads.linkedin.com
   skip-cert-verify: true
-- cipher: aes-256-gcm
-  name: 美国2
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 137.184.89.151
-  type: ss
-  udp: true
 - name: 台湾2
   server: a54ge.df6h451rh.xin
   port: 443
@@ -98,57 +133,91 @@ proxies:
   udp: true
   sni: docs.microsoft.com
   skip-cert-verify: true
-- name: 英国1
-  type: socks5
-  server: 221.133.22.195
-  port: 62000
-  username: KUs4xRXd
-  password: 480w0Yy4
+- client-fingerprint: edge
+  flow: xtls-rprx-vision
+  name: 美国5
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 38.91.101.135
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- alterId: 0
+  cipher: auto
+  name: 美国6
+  network: tcp
+  port: 1270
+  server: 172.111.36.244
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - name: 泰国2
   password: KT5hiU8o
   port: 42000
   server: 104.234.70.82
   type: socks5
   username: rnt2L4XO
-- name: 美国3
+- alterId: 0
+  cipher: auto
+  name: 美国7
+  network: tcp
+  port: 1270
+  server: 172.111.36.126
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 美国8
+  network: tcp
+  port: 1270
+  server: 38.22.17.89
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 美国9
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
+    short-id: c39cc7310a
+  server: 169.40.42.35
+  servername: yahoo.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
+- name: 美国10
   port: 443
   server: 172.64.69.89
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: 德国1
-  password: 'null'
+- name: 瑞典1
+  password: d4ca9415f0eac7897472e1e5b86d2e96
   port: 443
-  server: 172.64.68.89
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: 'null'
-- name: 美国4
-  port: 9002
-  server: 138.199.35.197
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: 美国5
-  type: http
-  server: 138.199.35.215
-  port: 9002
-  username: 'null'
-  password: 'null'
-  tls: true
-  skip-cert-verify: true
-- name: 美国6
-  password: 'null'
-  port: 9002
-  server: 138.199.35.219
-  skip-cert-verify: true
-  sni: 138.199.35.219
-  tls: true
-  type: http
-  username: 'null'
-- name: 美国7
+  server: promo.betust.net
+  skip-cert-verify: false
+  sni: ''
+  type: hysteria2
+- name: 美国11
   password: 'null'
   port: 9002
   server: 138.199.35.198
@@ -157,15 +226,34 @@ proxies:
   tls: true
   type: http
   username: 'null'
-- name: 美国8
+- name: 美国12
   password: 'null'
   port: 9002
-  server: 138.199.35.206
+  server: 138.199.35.219
   skip-cert-verify: true
+  sni: 138.199.35.219
   tls: true
   type: http
   username: 'null'
-- name: 美国9
+- name: 美国13
+  type: http
+  server: 138.199.35.206
+  port: 9002
+  username: 'null'
+  password: None
+  tls: true
+  skip-cert-verify: true
+- name: 美国14
+  password: ''
+  port: 9443
+  server: 38.95.111.226
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: ''
+  x-toolall-mihomo: true
+- name: 美国15
   type: vless
   network: ws
   server: 104.18.153.10
@@ -179,22 +267,7 @@ proxies:
     headers:
       Host: jp3.yohototo.top
     path: /tyxyws
-- name: 美国10
-  port: 9443
-  server: 38.95.111.226
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: 美国11
-  password: tta09q3b
-  port: 62000
-  server: 23.230.200.136
-  skip-cert-verify: true
-  type: socks5
-  username: uqywawrz
-- name: 美国12
+- name: 美国16
   type: vless
   server: 104.21.219.160
   port: 443
@@ -208,13 +281,7 @@ proxies:
     path: /tyxyws
     headers:
       Host: jp3.yohototo.top
-- name: 美国13
-  port: 9002
-  server: 138.199.35.195
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: 美国14
+- name: 美国17
   password: ''
   port: 9002
   server: 138.199.35.212
@@ -224,24 +291,33 @@ proxies:
   udp: true
   username: ''
   x-toolall-mihomo: true
-- name: 美国15
+- name: 美国18
   password: gs4BXwT6SW
   port: 10988
   server: 154.26.192.123
   type: http
   username: fQ67Dpe5dU
+- name: 阿联酋1
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  port: 13337
+  server: 128.254.186.146
+  skip-cert-verify: true
+  sni: 'off'
+  tls: false
+  type: hysteria2
 proxy-groups:
 - name: 🚀 节点选择
   type: select
   proxies:
   - 香港
   - 新加坡
+  - 日本
   - 美国
   - 台湾
   - 韩国
-  - 英国
-  - 德国
+  - 瑞典
   - 泰国
+  - 阿联酋
   - ♻️ 自动选择
   - 🔯 故障转移
   - DIRECT
@@ -254,6 +330,10 @@ proxy-groups:
   proxies:
   - 新加坡1
   - 新加坡2
+- name: 日本
+  type: select
+  proxies:
+  - 日本1
 - name: 美国
   type: select
   proxies:
@@ -272,6 +352,9 @@ proxy-groups:
   - 美国13
   - 美国14
   - 美国15
+  - 美国16
+  - 美国17
+  - 美国18
 - name: 台湾
   type: select
   proxies:
@@ -281,47 +364,51 @@ proxy-groups:
   type: select
   proxies:
   - 韩国1
-- name: 英国
+- name: 瑞典
   type: select
   proxies:
-  - 英国1
-- name: 德国
-  type: select
-  proxies:
-  - 德国1
+  - 瑞典1
 - name: 泰国
   type: select
   proxies:
   - 泰国1
   - 泰国2
+- name: 阿联酋
+  type: select
+  proxies:
+  - 阿联酋1
 - name: ♻️ 自动选择
   type: url-test
   proxies: &id001
   - 美国1
-  - 新加坡1
-  - 新加坡2
-  - 香港1
-  - 韩国1
-  - 泰国1
-  - 台湾1
   - 美国2
-  - 台湾2
-  - 英国1
-  - 泰国2
   - 美国3
-  - 德国1
+  - 新加坡1
+  - 香港1
+  - 新加坡2
+  - 日本1
   - 美国4
+  - 泰国1
+  - 韩国1
+  - 台湾1
+  - 台湾2
   - 美国5
   - 美国6
+  - 泰国2
   - 美国7
   - 美国8
   - 美国9
   - 美国10
+  - 瑞典1
   - 美国11
   - 美国12
   - 美国13
   - 美国14
   - 美国15
+  - 美国16
+  - 美国17
+  - 美国18
+  - 阿联酋1
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
