@@ -1,79 +1,27 @@
 proxies:
-- name: 美国1
-  type: vmess
-  network: tcp
-  server: 129.146.143.80
-  port: 48111
-  uuid: d4603cc2-e0ee-4651-83f5-1db5b7168177
-  tls: false
-  alterId: 0
-  cipher: auto
-- name: 美国2
-  type: vless
+- name: 新加坡1
   network: ws
-  server: 104.17.145.145
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  servername: site.check-looks.space
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
+  port: 8080
+  server: 104.26.13.31
+  servername: ip.sb
+  tls: false
+  type: vless
+  uuid: 3e06b1db-2efb-446e-ba2d-68850dfd2f9d
   ws-opts:
     headers:
-      Host: site.check-looks.space
+      Host: bdfba-cool-tree-b580.v8fz4kbv.workers.dev
     path: /
-- name: 美国3
-  password: AIcYjw5Oc9Rrrr9SGDUBbBIC
-  port: 36712
-  server: 38.76.150.108
-  skip-cert-verify: true
-  sni: 38.76.150.108"
-  type: hysteria2
-- name: 美国4
-  password: fce629d692a7b1ad71a17dae29d8b3c6
-  port: 8443
-  server: 172.87.24.53
-  skip-cert-verify: true
-  sni: hy2k2p.local
-  type: hysteria2
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 美国5
-  network: raw
-  port: 443
-  reality-opts:
-    public-key: vVI2d7f6Kor_qq5G9dj9Mgl3uzN0aN9EVndPbP3y5GY
-    short-id: 446efed1ff571486
-  server: 38.145.220.193
-  servername: www.cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 07a4351f-f5c8-4739-b70a-f76c08c9c9a0
-- name: 美国6
+- name: 加拿大1
   type: vmess
-  network: ws
   server: 172.64.145.93
   port: 443
   uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-  skip-cert-verify: true
-  tls: true
   alterId: 0
   cipher: auto
-  ws-opts:
-    headers:
-      Host: guanwang.awsno.com
-    path: /hls/cctv5phd.m3u8
-- name: 美国7
-  password: a75243d0f5c2e31bd6c8c118b4f6442f81ad
-  port: 443
-  server: 176.122.173.224
-  skip-cert-verify: true
-  sni: ''
-  type: trojan
   udp: true
+  tls: true
+  servername: guanwang.awsno.com
+  network: ws
 - name: 香港1
   server: ibsdsf.df6h451rh.xin
   port: 443
@@ -83,48 +31,62 @@ proxies:
   udp: true
   sni: docs.microsoft.com
   skip-cert-verify: true
-- name: 美国8
-  type: vmess
-  network: ws
-  server: 104.18.42.163
-  port: 443
-  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: guanwang.awsno.com
-    path: /hls/cctv5phd.m3u8
-- type: vless
-  name: 日本1
-  server: 185.200.66.193
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  udp: true
-  tls: true
-  servername: jp3.yohototo.top
-  sni: jp3.yohototo.top
-  skip-cert-verify: false
-  client-fingerprint: unsafe
-  network: ws
-  ws-opts:
-    path: /tyxyws
-- client-fingerprint: chrome
+- client-fingerprint: random
   flow: xtls-rprx-vision
-  name: 美国9
-  network: raw
-  port: 443
+  name: 美国1
+  network: tcp
+  port: 23576
   reality-opts:
-    public-key: 18bEDNtj1ORlPc0Sc7QhS0HCNLjwrY4vB3jpOxpmWDk
-    short-id: 96c3071ad2ae0e73
-  server: 192.255.149.219
-  servername: www.cloudflare.com
+    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
+    short-id: ''
+  server: 15.204.97.219
+  servername: fuck.rkn
   tls: true
   type: vless
   udp: true
-  uuid: 9346a2f7-193d-4a9f-a64a-2386f530068e
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+- name: 新加坡2
+  network: ws
+  port: 8080
+  server: www.gov.se
+  servername: www.gov.se
+  tls: false
+  type: vless
+  uuid: 989d58b8-d2ea-4d28-b5ff-0f3cd078f2cf
+  ws-opts:
+    headers:
+      Host: sdf23g-billowing-moon-348e.mzm468gc.workers.dev
+    path: /
+- name: 英国1
+  type: http
+  server: 103.86.117.202
+  port: 443
+  tls: true
+  sni: 103.86.117.202
+  skip-cert-verify: true
+- name: 美国2
+  type: vmess
+  server: 104.18.42.163
+  port: 443
+  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: guanwang.awsno.com
+  network: ws
+- name: 新加坡3
+  network: ws
+  password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
+  port: 8443
+  server: www.wto.org
+  skip-cert-verify: true
+  sni: jiangjc.pages.dev
+  type: trojan
+  ws-opts:
+    headers:
+      Host: jiangjc.pages.dev
+    path: /
 - name: 台湾1
   server: mfjh645drfj1dr6j5.df6h451rh.xin
   port: 443
@@ -134,6 +96,13 @@ proxies:
   udp: true
   sni: px.ads.linkedin.com
   skip-cert-verify: true
+- name: 美国3
+  password: AIcYjw5Oc9Rrrr9SGDUBbBIC
+  port: 36712
+  server: 38.76.150.108
+  skip-cert-verify: true
+  sni: 38.76.150.108
+  type: hysteria2
 - name: 台湾2
   server: a54ge.df6h451rh.xin
   port: 443
@@ -143,138 +112,324 @@ proxies:
   udp: true
   sni: docs.microsoft.com
   skip-cert-verify: true
-- name: 美国10
-  server: 104.19.56.65
+- type: vless
+  name: 荷兰1
+  server: 188.164.248.110
   port: 443
-  type: vless
-  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
+  uuid: 13134515-adc7-404b-8d2a-f9ad99e8dcbd
+  udp: true
   tls: true
-  packet-encoding: xudp
-  servername: senflarelink-node-wvu0gh.pages.dev
-  client-fingerprint: chrome
+  servername: imanvipreserved.pages.dev
+  sni: imanvipreserved.pages.dev
+  skip-cert-verify: false
   network: ws
   ws-opts:
     path: /
     headers:
-      Host: senflarelink-node-wvu0gh.pages.dev
-  udp: true
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 美国11
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: MTckR4GDlgw8BzqJQh5l5f9N_kUyc1RdkY4otPcmEV0
-    short-id: c5265be9bcd5c30c
-  server: clash.zehh.de5.net
-  servername: gateway.icloud.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 753c69a3-c2c5-42fc-b212-d65be44eff11
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 美国12
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: a-Z21pa6UJgctF4D6kbEfHX8bbOvJtWU6t8AKWt4Z1Y
-    short-id: bb7cbfbc01837933
-  server: 65.49.200.230
-  servername: www.apple.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: a4716322-c719-403d-a011-f48edb9cd7a1
-- name: 美国13
+      Host: imanvipreserved.pages.dev
+- name: 美国4
   type: vmess
-  network: ws
   server: www.shopify.com
   port: 443
-  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-  skip-cert-verify: true
-  tls: true
+  uuid: d187a23a-76a9-4d55-84e3-ea3b8b222cbf
   alterId: 0
   cipher: auto
-  ws-opts:
-    headers:
-      Host: guanwang.awsno.com
-    path: /hls/cctv5phd.m3u8
+  udp: true
+  tls: true
+  servername: dimensional-regularly-buildings-keys.trycloudflare.com
+  network: ws
 - name: 泰国1
   password: VAwyJQX0iKMJiyCw5UVK9wGH
   port: 42000
   server: 103.14.164.30
   type: socks5
   username: route164JIa2CBPxfy
-- alterId: 0
-  cipher: auto
-  name: 美国14
-  network: tcp
-  port: 1270
-  server: 169.197.142.68
-  servername: xmfhlpy.com
+- name: 新加坡4
+  network: ws
+  port: 443
+  server: 162.159.152.4
+  servername: rAyAn-007.mAxImA.DpDnS.OrG
   skip-cert-verify: false
   tls: true
-  type: vmess
+  type: vless
+  uuid: f2a73750-3087-48ff-a763-1348c15dce68
+  ws-opts:
+    headers:
+      Host: rAyAn-007.mAxImA.DpDnS.OrG
+    path: /fp=chrome
+- name: 美国5
+  server: 162.159.236.25
+  port: 2096
+  type: vless
+  uuid: 1cb47241-7a0b-4c21-85b6-b4833772487c
+  tls: true
+  servername: iok.yunn.me
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /seller/lib/class/proxyip=ProxyIP.US.CMLiussss.net?ed=2560
+    headers:
+      Host: iok.yunn.me
   udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: 美国15
-  network: tcp
+- name: 荷兰2
+  server: 172.67.154.175
+  port: 2083
+  type: vless
+  uuid: 1cb47241-7a0b-4c21-85b6-b4833772487c
+  tls: true
+  servername: iok.yunn.me
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /student/test/blog/proxyip=ProxyIP.US.CMLiussss.net?ed=2560
+    headers:
+      Host: iok.yunn.me
+  udp: true
+- client-fingerprint: chrome
+  name: 美国6
+  network: ws
   port: 443
-  reality-opts:
-    public-key: fAOK1d0KeJUrQI3bhryt--RaNRETe4Zlv0HBMPovF1o
-    short-id: 99d2b87fbd
-  server: 18.144.176.31
-  servername: www.amd.com
+  server: 104.17.201.77
+  servername: 8t.de5.net
   tls: true
   type: vless
   udp: true
-  uuid: 8251213a-d8d8-4386-990e-eb278943292d
-- name: 美国16
-  network: tcp
+  uuid: 5e90a83d-4082-42c1-abcf-bd5f06dee084
+  ws-opts:
+    headers:
+      Host: 8t.de5.net
+    path: /5e90a83d-4082-42c1-abcf-bd5f06dee084?ed=2048
+- name: 新加坡5
+  server: 172.64.154.220
+  port: 2087
+  type: vless
+  uuid: 1cb47241-7a0b-4c21-85b6-b4833772487c
+  tls: true
+  servername: iok.yunn.me
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /doujin/proxyip=ProxyIP.US.CMLiussss.net?ed=2560
+    headers:
+      Host: iok.yunn.me
+  udp: true
+- name: 美国7
+  server: 104.19.35.223
   port: 443
-  server: 216.106.185.158
-  servername: kuruish.org
-  skip-cert-verify: true
+  type: vless
+  uuid: 1cb47241-7a0b-4c21-85b6-b4833772487c
+  tls: true
+  servername: iok.yunn.me
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /doujin/episodes/dh/proxyip=ProxyIP.US.CMLiussss.net?ed=2560
+    headers:
+      Host: iok.yunn.me
+  udp: true
+- name: 新加坡6
+  server: 104.18.35.152
+  port: 8443
+  type: vless
+  uuid: 1cb47241-7a0b-4c21-85b6-b4833772487c
+  tls: true
+  servername: iok.yunn.me
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /site/archive/proxyip=ProxyIP.US.CMLiussss.net?ed=2560
+    headers:
+      Host: iok.yunn.me
+  udp: true
+- type: vless
+  name: 美国8
+  server: 172.66.0.118
+  port: 8443
+  uuid: b69cf773-da16-486e-afce-a45b94f998b3
+  udp: true
+  tls: true
+  servername: senflarelink-node-m3bfbn.pages.dev
+  sni: senflarelink-node-m3bfbn.pages.dev
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /flow=
+    headers:
+      Host: senflarelink-node-m3bfbn.pages.dev
+- name: 美国9
+  network: ws
+  port: 80
+  server: www.hcaptcha.com
+  tls: false
+  type: vless
+  udp: true
+  uuid: 33ad0b97-01c5-48b0-8530-440b90e756aa
+  ws-opts:
+    headers:
+      Host: worker3.faniw6556.workers.dev
+    path: /ZSwEHuFy9lC7zgDp
+- client-fingerprint: chrome
+  name: 美国10
+  network: ws
+  port: 2083
+  server: 172.64.67.206
+  servername: io2.nnnr.me
   tls: true
   type: vless
   udp: true
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-- name: 美国17
+  uuid: 1cb47241-7a0b-4c21-85b6-b4833772487c
+  ws-opts:
+    headers:
+      Host: io2.nnnr.me
+    path: /trade/bt/student/proxyip=ProxyIP.SG.CMLiussss.net?ed=2560
+- name: 德国1
+  server: 141.101.113.189
+  port: 8443
+  type: vless
+  uuid: 1cb47241-7a0b-4c21-85b6-b4833772487c
+  tls: true
+  servername: iok.yunn.me
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /uploads/proxyip=ProxyIP.US.CMLiussss.net?ed=2560
+    headers:
+      Host: iok.yunn.me
+  udp: true
+- name: 美国11
+  network: ws
+  port: 443
+  server: kozel.cc.cd
+  servername: kozel.cc.cd
+  tls: true
+  type: vless
+  uuid: 3b01a777-55e7-49f6-8637-d94ee69607c6
+  ws-opts:
+    headers:
+      Host: kozel.cc.cd
+    path: /118.151.222.66=17317fp=chromefp=chrome
+- name: 美国12
+  server: 104.19.46.173
+  port: 2053
+  type: vless
+  uuid: 1cb47241-7a0b-4c21-85b6-b4833772487c
+  tls: true
+  servername: iok.yunn.me
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /event/discount/proxyip=ProxyIP.US.CMLiussss.net?ed=2560
+    headers:
+      Host: iok.yunn.me
+  udp: true
+- name: 美国13
+  server: 104.17.154.249
+  port: 443
+  type: vless
+  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
+  tls: true
+  packet-encoding: xudp
+  servername: senflarelink-node-kcf6kb.pages.dev
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: senflarelink-node-kcf6kb.pages.dev
+  udp: true
+- client-fingerprint: chrome
+  name: 美国14
+  network: ws
+  port: 2087
+  server: 172.66.3.197
+  servername: io2.nnnr.me
+  tls: true
+  type: vless
+  udp: true
+  uuid: 1cb47241-7a0b-4c21-85b6-b4833772487c
+  ws-opts:
+    headers:
+      Host: io2.nnnr.me
+    path: /content/wiki/img/proxyip=ProxyIP.SG.CMLiussss.net?ed=2560
+- name: 美国15
   type: http
   server: brd.superproxy.io
   port: 44445
-  username: brd-customer-hl_e5e77144-zone-isp_proxy1-ip-91.108.216.151
-  password: lloe5qsu194c
+  username: brd-customer-hl_c2eafe5f-zone-isp_proxy1-ip-91.108.217.150
+  password: 7nps29zz4w79
   tls: true
-- name: 美国18
-  server: 216.227.161.95
-  port: 7443
-  type: vless
-  uuid: 218fd696-e3a2-4c33-b397-a5f13a82969e
+- type: vless
+  name: 西班牙1
+  server: 185.18.250.252
+  port: 443
+  uuid: f77299ea-e13d-417d-8cdc-ce5566dfc94b
   udp: true
   tls: true
-  servername: media3.abvphelp.cc
-  reality-opts:
-    public-key: uNqGvaJEIFTFQvAxsTDhetPxkIWzJuBtxXsK0yFMYzM
-    short-id: 48d5cf47
-  client-fingerprint: chrome
-  network: grpc
-  grpc-opts:
-    grpc-service-name: grpc
-- name: 美国19
-  server: 167.17.74.191
+  servername: edu.ruangguru.com.r3xxe.eu.cc
+  sni: edu.ruangguru.com.r3xxe.eu.cc
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /nl-tw
+    headers:
+      Host: edu.ruangguru.com.r3xxe.eu.cc
+- client-fingerprint: chrome
+  name: 美国16
+  network: ws
+  port: 2087
+  server: 104.19.46.212
+  servername: io2.nnnr.me
+  tls: true
+  type: vless
+  udp: true
+  uuid: 1cb47241-7a0b-4c21-85b6-b4833772487c
+  ws-opts:
+    headers:
+      Host: io2.nnnr.me
+    path: /content/picture/proxyip=ProxyIP.SG.CMLiussss.net?ed=2560
+- name: 德国2
+  server: 172.66.197.28
   port: 443
   type: vless
-  uuid: a4e33dc8-a0e0-49e5-99a8-59994e2e4653
-  udp: true
+  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
   tls: true
-  servername: us.4subnodes.com
-  client-fingerprint: firefox
-  network: tcp
-- name: 美国20
+  packet-encoding: xudp
+  servername: senflarelink-node-pjmtc3.pages.dev
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: senflarelink-node-pjmtc3.pages.dev
+  udp: true
+- name: 德国3
+  server: 162.159.129.239
+  port: 443
+  type: vless
+  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
+  tls: true
+  packet-encoding: xudp
+  servername: senflarelink-node-71i.pages.dev
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: senflarelink-node-71i.pages.dev
+  udp: true
+- name: 美国17
+  network: ws
+  password: '123456'
+  port: 2096
+  server: 104.18.35.86
+  skip-cert-verify: true
+  sni: 321dfbc6.uir-9i6.pages.dev
+  type: trojan
+  ws-opts:
+    headers:
+      Host: 321dfbc6.uir-9i6.pages.dev
+    path: /
+- name: 美国18
   server: 104.17.158.168
   port: 443
   type: vless
@@ -289,23 +444,15 @@ proxies:
     headers:
       Host: senflarelink-node-7mofj4.pages.dev
   udp: true
-- name: 美国21
-  server: 104.19.58.37
-  port: 443
+- name: 美国19
+  network: tcp
+  port: 58
+  server: xinxuanx.duckdns.org
   type: vless
-  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
-  tls: true
-  packet-encoding: xudp
-  servername: senflarelink-node-npq9cm.pages.dev
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: senflarelink-node-npq9cm.pages.dev
   udp: true
+  uuid: 9045d71f-4157-4cbd-a129-f7992926f4b6
 - type: trojan
-  name: 美国22
+  name: 美国20
   server: sclass-c2.catcat321.com
   port: 20003
   password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
@@ -314,7 +461,36 @@ proxies:
   servername: hk.catxstar.com
   sni: hk.catxstar.com
   skip-cert-verify: false
-- name: 日本2
+- client-fingerprint: chrome
+  name: 美国21
+  network: ws
+  port: 443
+  server: 104.17.187.45
+  servername: io2.nnnr.me
+  tls: true
+  type: vless
+  udp: true
+  uuid: 1cb47241-7a0b-4c21-85b6-b4833772487c
+  ws-opts:
+    headers:
+      Host: io2.nnnr.me
+    path: /jumping/proxyip=ProxyIP.SG.CMLiussss.net?ed=2560
+- name: 美国22
+  server: 104.17.115.244
+  port: 443
+  type: vless
+  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
+  tls: true
+  packet-encoding: xudp
+  servername: senflarelink-node-l6kpt0.pages.dev
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: senflarelink-node-l6kpt0.pages.dev
+  udp: true
+- name: 日本1
   port: 443
   server: fan.571589.xyz
   tls: true
@@ -325,170 +501,178 @@ proxies:
   server: 103.184.113.236
   type: socks5
   username: qT46DZLv
-- cipher: aes-256-gcm
-  name: 美国23
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 167.88.63.99
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 美国24
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.22.17.219
-  type: ss
-  udp: true
-- name: 美国25
-  network: tcp
-  port: 8444
-  server: 198.46.152.61
-  servername: www.microsoft.com
-  skip-cert-verify: true
-  tls: true
+- name: 新加坡7
+  server: 104.18.33.58
+  port: 8443
   type: vless
-  udp: true
-  uuid: 20c84c6b-a290-4509-a61f-df91a053f6d6
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: 美国26
-  network: tcp
-  port: 23576
-  reality-opts:
-    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-    short-id: ''
-  server: 15.204.97.219
-  servername: fuck.rkn
+  uuid: 1cb47241-7a0b-4c21-85b6-b4833772487c
   tls: true
-  type: vless
-  udp: true
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-- cipher: aes-256-gcm
-  name: 美国27
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 167.88.63.39
-  type: ss
-  udp: true
-- name: 美国28
-  server: 185.215.132.18
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 美国29
-  server: 38.22.17.139
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- alterId: 0
-  cipher: auto
-  name: 美国30
-  network: tcp
-  port: 1270
-  server: 38.143.66.142
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: 美国31
-  server: 15.204.97.216
-  port: 23576
-  type: vless
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-  udp: true
-  tls: true
-  flow: xtls-rprx-vision
-  servername: fuck.rkn
-  reality-opts:
-    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-    short-id: '01'
+  servername: iok.yunn.me
   client-fingerprint: chrome
-  network: tcp
-- name: 美国32
-  type: trojan
   network: ws
-  server: 104.26.7.37
-  port: 443
-  password: d0298536-d670-4045-bbb1-ddd5ea68683e
-  skip-cert-verify: true
+  ws-opts:
+    path: /show/proxyip=ProxyIP.US.CMLiussss.net?ed=2560
+    headers:
+      Host: iok.yunn.me
   udp: true
-  sni: azadnet-4tt.pages.dev
+- name: 美国23
+  password: 0b396097d052915ef304b40d2bda6a2d
+  port: 8443
+  server: 179.254.94.184
+  skip-cert-verify: true
+  sni: 'off'
+  type: hysteria2
+- name: 美国24
+  type: http
+  server: 137.175.22.56
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- client-fingerprint: chrome
+  name: 美国25
+  network: ws
+  port: 443
+  server: 45.82.244.40
+  servername: 8t.de5.net
+  tls: true
+  type: vless
+  udp: true
+  uuid: 5e90a83d-4082-42c1-abcf-bd5f06dee084
   ws-opts:
     headers:
-      Host: azadnet-4tt.pages.dev
-    path: /azadnet-4tt.pages.dev/?ed=2560&PROT_TYPE=trojan
+      Host: 8t.de5.net
+    path: /5e90a83d-4082-42c1-abcf-bd5f06dee084?ed=2048
+- name: 英国2
+  type: hysteria2
+  server: 66.70.179.198
+  port: 8446
+  password: capadm0121188a:mF0JwWCUwwH2iVUJLhUfDL20
+  sni: vpn.local
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: B50trH7TnbvvBsqf
 - cipher: aes-256-gcm
-  name: 美国33
+  name: 美国26
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 67.220.73.178
+  server: 38.128.66.32
   type: ss
   udp: true
-- cipher: aes-256-gcm
-  name: 美国34
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.64.138.135
-  type: ss
+- name: 美国27
+  network: tcp
+  port: 443
+  server: 216.106.185.158
+  servername: 216.106.185.158
+  skip-cert-verify: true
+  tls: true
+  type: vless
   udp: true
-- name: 美国35
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+- name: 新加坡8
+  server: 172.64.150.197
+  port: 443
+  type: vless
+  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
+  tls: true
+  packet-encoding: xudp
+  servername: senflarelink-node-6b9.pages.dev
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: senflarelink-node-6b9.pages.dev
+  udp: true
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 美国28
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: 18bEDNtj1ORlPc0Sc7QhS0HCNLjwrY4vB3jpOxpmWDk
+    short-id: 96c3071ad2ae0e73
+  server: 192.255.149.219
+  servername: www.cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 9346a2f7-193d-4a9f-a64a-2386f530068e
+- name: 美国29
   port: 9443
   server: 38.95.111.226
   skip-cert-verify: true
   tls: true
   type: http
-- name: 美国36
-  type: vmess
-  network: ws
+- name: 美国30
   server: 172.67.161.144
   port: 8443
+  type: vmess
   uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  skip-cert-verify: true
-  tls: true
   alterId: 0
   cipher: auto
+  tls: true
+  skip-cert-verify: false
+  network: ws
   ws-opts:
+    path: /
     headers:
       Host: v2ray1.dozapp.xyz
-    path: /lMnsZUN4/
-- name: 美国37
+- name: 美国31
+  server: 38.64.138.135
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 美国32
   type: vless
-  network: ws
   server: 104.20.0.89
   port: 2053
   uuid: 5f4e9bd0-4c9a-416b-92c3-ca43174728de
-  servername: farsnewsir.pages.dev
-  skip-cert-verify: false
-  tls: true
   udp: true
-  tfo: false
+  network: tcp
+- type: vless
+  name: 美国33
+  server: 167.68.4.131
+  port: 8443
+  uuid: 40af9131-d540-448a-bc56-5bba147a1dc3
+  udp: true
+  tls: true
+  servername: proxy-34l.pages.dev
+  sni: proxy-34l.pages.dev
+  skip-cert-verify: false
   client-fingerprint: chrome
-  flow: ''
-  ws-opts:
-    headers:
-      Host: farsnewsir.pages.dev
-    path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
-- name: 美国38
-  type: vmess
   network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: proxy-34l.pages.dev
+- name: 美国34
+  type: vless
+  server: 8.6.112.0
+  port: 443
+  uuid: 68a0181c-8264-4e10-bccc-a4771036ad44
+  udp: true
+  network: ws
+  tls: true
+  servername: worker3.fonep7558.workers.dev
+  client-fingerprint: firefox
+  ws-opts:
+    path: /FVY1GD1e5FxKmN08
+    headers:
+      Host: worker3.fonep7558.workers.dev
+- name: 美国35
+  type: vmess
   server: 172.67.190.164
   port: 443
   uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-  skip-cert-verify: true
-  tls: true
-  alterId: 64
+  alterId: 0
   cipher: auto
-  ws-opts:
-    headers:
-      Host: guanwang.awsno.com
-    path: /hls/cctv5phd.m3u8
-- name: 美国39
+  udp: true
+  tls: true
+  servername: guanwang.awsno.com
+  network: ws
+- name: 美国36
   password: 'null'
   port: 9002
   server: 138.199.35.206
@@ -496,7 +680,7 @@ proxies:
   tls: true
   type: http
   username: 'null'
-- name: 美国40
+- name: 美国37
   password: 'null'
   port: 9002
   server: 138.199.35.219
@@ -505,7 +689,14 @@ proxies:
   tls: true
   type: http
   username: 'null'
-- name: 美国41
+- cipher: chacha20-ietf-poly1305
+  name: 美国38
+  password: 6yzcGxLalx0T
+  port: 443
+  server: 108.181.88.2
+  type: ss
+  udp: true
+- name: 美国39
   password: ''
   port: 9002
   server: 138.199.35.200
@@ -515,21 +706,18 @@ proxies:
   udp: true
   username: ''
   x-toolall-mihomo: true
-- name: 美国42
+- name: 美国40
   type: vmess
-  network: ws
   server: 172.64.80.1
   port: 8443
   uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  skip-cert-verify: false
-  tls: true
   alterId: 0
   cipher: auto
-  ws-opts:
-    headers:
-      Host: v2ray1.dozapp.xyz
-    path: /
-- name: 美国43
+  udp: true
+  tls: true
+  servername: v2ray1.dozapp.xyz
+  network: ws
+- name: 美国41
   type: vmess
   server: 188.114.99.137
   port: 443
@@ -538,9 +726,9 @@ proxies:
   cipher: auto
   udp: true
   tls: true
-  servername: ''
+  servername: guanwang.awsno.com
   network: ws
-- name: 美国44
+- name: 美国42
   password: ''
   port: 9002
   server: 138.199.35.212
@@ -550,106 +738,103 @@ proxies:
   udp: true
   username: ''
   x-toolall-mihomo: true
-- cipher: rc4-md5
-  name: 美国45
-  password: 14fFPrbezE3HDZzsMOr6
-  port: 8080
-  server: 138.199.43.159
-  type: ss
+- client-fingerprint: chrome
+  name: 美国43
+  network: ws
+  port: 443
+  server: 66.42.99.221
+  servername: 8t.de5.net
+  tls: true
+  type: vless
   udp: true
-- name: 美国46
+  uuid: 5e90a83d-4082-42c1-abcf-bd5f06dee084
+  ws-opts:
+    headers:
+      Host: 8t.de5.net
+    path: /5e90a83d-4082-42c1-abcf-bd5f06dee084?ed=2048
+- name: 美国44
   password: gs4BXwT6SW
   port: 10988
   server: 154.26.192.123
   type: http
   username: fQ67Dpe5dU
-- name: 美国47
+- name: 美国45
   type: vmess
-  network: ws
   server: 104.16.0.1
   port: 8443
   uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  skip-cert-verify: false
-  tls: true
   alterId: 0
   cipher: auto
-  ws-opts:
-    headers:
-      Host: v2ray1.dozapp.xyz
-    path: /
-- alterId: 0
-  cipher: auto
-  name: 美国48
-  network: tcp
-  port: 1270
-  server: 167.88.63.39
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
   udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: 美国49
+  tls: true
+  servername: v2ray1.dozapp.xyz
+  network: ws
+- name: 美国46
   port: 443
   server: 172.64.69.89
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- alterId: 0
-  cipher: auto
-  name: 美国50
-  network: tcp
-  port: 1270
-  server: 167.88.63.37
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
+- cipher: aes-256-gcm
+  name: 美国47
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.22.17.129
+  type: ss
   udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 美国51
-  network: tcp
-  port: 1270
-  server: 172.111.36.147
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 美国52
-  network: raw
-  port: 1270
-  server: 172.111.36.137
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- client-fingerprint: firefox
+- client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 美国53
-  network: raw
+  name: 美国48
+  network: tcp
   port: 443
   reality-opts:
-    public-key: OQu-e59wDwOSwiBBawquNAPhg8Li1hmioWU2Up1TGDw
-    short-id: c33807f76b689c9a
-  server: 179.254.92.134
-  servername: assets-70.topp-con.xyz
+    public-key: fAOK1d0KeJUrQI3bhryt--RaNRETe4Zlv0HBMPovF1o
+    short-id: 99d2b87fbd
+  server: 18.144.176.31
+  servername: www.amd.com
   tls: true
   type: vless
   udp: true
-  uuid: 7ad63b26-bf70-4872-8fab-ebaf73a1e19d
-- name: 美国54
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  uuid: 8251213a-d8d8-4386-990e-eb278943292d
+- client-fingerprint: chrome
+  name: 美国49
+  network: ws
   port: 443
-  server: 3.16.50.88
+  server: 198.55.109.181
+  servername: 6t.us.ci
+  tls: true
+  type: vless
+  udp: true
+  uuid: 9e6de9ae-8c01-403b-a4eb-0ce846d3734c
+  ws-opts:
+    headers:
+      Host: 6t.us.ci
+    path: /9e6de9ae-8c01-403b-a4eb-0ce846d3734c?ed=2048
+- cipher: aes-256-gcm
+  name: 美国50
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.121.43.225
+  type: ss
+  udp: true
+- client-fingerprint: chrome
+  name: 美国51
+  network: ws
+  port: 443
+  server: 104.238.140.120
+  servername: 8t.de5.net
+  tls: true
+  type: vless
+  udp: true
+  uuid: 5e90a83d-4082-42c1-abcf-bd5f06dee084
+  ws-opts:
+    headers:
+      Host: 8t.de5.net
+    path: /5e90a83d-4082-42c1-abcf-bd5f06dee084?ed=2048
+- name: 美国52
+  type: http
+  server: 137.175.22.41
+  port: 443
+  tls: true
   skip-cert-verify: true
-  sni: ''
-  type: hysteria2
